@@ -1,0 +1,51 @@
+# Diffusion模型配置文件
+model:
+  condition_dim: 6144      # 条件维度 (6 * 1024)
+  output_dim: 72           # 输出维度 (24 * 3)
+  hidden_dim: 256          # UNet隐藏层维度
+  num_layers: 4            # UNet层数
+  time_embed_dim: 128      # 时间嵌入维度
+  dropout: 0.1             # Dropout比率
+
+diffusion:
+  num_timesteps: 1000      # 扩散步数
+  beta_schedule: "linear"  # beta调度方式 (linear/cosine)
+  beta_start: 0.0001       # beta起始值
+  beta_end: 0.02           # beta结束值
+  
+sampling:
+  method: "ddim"           # 采样方法 (ddpm/ddim)
+  num_steps: 50            # 采样步数
+  num_samples: 10          # 生成样本数（ensemble）
+  eta: 0.0                 # DDIM参数
+
+data:
+  sequence_length: 6       # 输入历史步长
+  prediction_length: 24    # 预测未来步长
+  train_ratio: 0.8         # 训练集比例
+  val_ratio: 0.1           # 验证集比例
+  batch_size: 16           # 批次大小
+  num_workers: 4           # 数据加载线程数
+
+training:
+  epochs: 200              # 训练轮数
+  learning_rate: 0.0002    # 学习率
+  weight_decay: 0.0001     # 权重衰减
+  grad_clip: 1.0           # 梯度裁剪
+  ema_decay: 0.9999        # EMA衰减率
+  early_stopping_patience: 20  # 早停耐心值
+  lr_scheduler:
+    type: "CosineAnnealingLR"
+    T_max: 200
+    eta_min: 0.00001
+
+paths:
+  embeddings: "data/embeddings_sequences.pkl"
+  sequences: "data/diffusion_sequences.pkl"
+  checkpoint_dir: "checkpoints/diffusion"
+  log_dir: "logs/diffusion"
+
+device: "cuda"             # cuda 或 cpu
+mixed_precision: true      # 混合精度训练
+seed: 42                   # 随机种子
+

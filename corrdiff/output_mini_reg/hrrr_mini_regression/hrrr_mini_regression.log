@@ -1,0 +1,1018 @@
+[2025-10-18 17:24:01,663][main][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-18 17:24:01,665][main][INFO] - [94mSaving the outputs in C:\Users\fyp\Desktop\FYP\corrdiff[0m
+[2025-10-18 17:24:01,665][checkpoint][WARNING] - [93mProvided checkpoint directory .\checkpoints_regression does not exist, skipping load[0m
+[2025-10-18 17:24:16,705][main][INFO] - [94mPatch-based training disabled[0m
+[2025-10-18 17:24:16,900][checkpoint][WARNING] - [93mProvided checkpoint directory .\checkpoints_regression does not exist, skipping load[0m
+[2025-10-18 17:25:25,444][main][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-18 17:25:25,446][main][INFO] - [94mSaving the outputs in C:\Users\fyp\Desktop\FYP\corrdiff[0m
+[2025-10-18 17:25:25,446][checkpoint][WARNING] - [93mProvided checkpoint directory .\checkpoints_regression does not exist, skipping load[0m
+[2025-10-18 17:25:39,576][main][INFO] - [94mPatch-based training disabled[0m
+[2025-10-18 17:25:39,756][checkpoint][WARNING] - [93mProvided checkpoint directory .\checkpoints_regression does not exist, skipping load[0m
+[2025-10-18 17:25:39,758][main][INFO] - [94mUsing 4 gradient accumulation rounds[0m
+[2025-10-18 17:25:39,760][main][INFO] - [94mTraining a non-patched model: patch gradient accumulation automatically disabled.[0m
+[2025-10-18 17:25:39,763][checkpoint][WARNING] - [93mProvided checkpoint directory .\checkpoints_regression does not exist, skipping load[0m
+[2025-10-18 17:25:39,763][main][INFO] - [94mTraining for 2000000 images...[0m
+[2025-10-18 17:26:02,397][checkpoint][WARNING] - [93mOutput directory .\checkpoints_regression does not exist, will attempt to create[0m
+[2025-10-18 17:26:02,518][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.5120.mdlus[0m
+[2025-10-18 17:26:02,664][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.5120.pt[0m
+[2025-10-18 17:26:05,928][main][INFO] - [94mStarting Profiler at 6144[0m
+[2025-10-18 17:26:06,734][main][INFO] - [94mStopping Profiler at 6400[0m
+[2025-10-18 17:26:18,887][main][INFO] - [94msamples 10240.0   training_loss 1773.69 training_loss_running_mean 3602.49 learning_rate 0.00020000 total_sec 39.1    sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.81   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:26:18,996][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.10240.mdlus[0m
+[2025-10-18 17:26:19,118][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.10240.pt[0m
+[2025-10-18 17:26:34,639][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.15104.mdlus[0m
+[2025-10-18 17:26:34,755][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.15104.pt[0m
+[2025-10-18 17:26:50,954][main][INFO] - [94msamples 20224.0   training_loss 1880.03 training_loss_running_mean 1849.12 learning_rate 0.00020000 total_sec 71.2    sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.81   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:26:51,076][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.20224.mdlus[0m
+[2025-10-18 17:26:51,213][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.20224.pt[0m
+[2025-10-18 17:27:06,668][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.25088.mdlus[0m
+[2025-10-18 17:27:06,781][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.25088.pt[0m
+[2025-10-18 17:27:22,965][main][INFO] - [94msamples 30208.0   training_loss 1515.30 training_loss_running_mean 1625.22 learning_rate 0.00020000 total_sec 103.2   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.81   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:27:23,087][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.30208.mdlus[0m
+[2025-10-18 17:27:23,215][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.30208.pt[0m
+[2025-10-18 17:27:38,706][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.35072.mdlus[0m
+[2025-10-18 17:27:38,829][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.35072.pt[0m
+[2025-10-18 17:27:55,083][main][INFO] - [94msamples 40192.0   training_loss 1586.48 training_loss_running_mean 1586.34 learning_rate 0.00020000 total_sec 135.3   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.81   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:27:55,192][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.40192.mdlus[0m
+[2025-10-18 17:27:55,311][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.40192.pt[0m
+[2025-10-18 17:28:10,952][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.45056.mdlus[0m
+[2025-10-18 17:28:11,089][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.45056.pt[0m
+[2025-10-18 17:28:27,337][main][INFO] - [94msamples 50176.0   training_loss 1660.90 training_loss_running_mean 1565.75 learning_rate 0.00020000 total_sec 167.6   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.81   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:28:27,461][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.50176.mdlus[0m
+[2025-10-18 17:28:27,588][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.50176.pt[0m
+[2025-10-18 17:28:43,186][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.55040.mdlus[0m
+[2025-10-18 17:28:43,312][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.55040.pt[0m
+[2025-10-18 17:28:59,571][main][INFO] - [94msamples 60160.0   training_loss 1570.32 training_loss_running_mean 1526.27 learning_rate 0.00020000 total_sec 199.8   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:28:59,691][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.60160.mdlus[0m
+[2025-10-18 17:28:59,807][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.60160.pt[0m
+[2025-10-18 17:29:15,440][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.65024.mdlus[0m
+[2025-10-18 17:29:15,564][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.65024.pt[0m
+[2025-10-18 17:29:31,734][main][INFO] - [94msamples 70144.0   training_loss 1292.06 training_loss_running_mean 1481.78 learning_rate 0.00020000 total_sec 232.0   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:29:31,870][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.70144.mdlus[0m
+[2025-10-18 17:29:32,017][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.70144.pt[0m
+[2025-10-18 17:29:47,598][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.75008.mdlus[0m
+[2025-10-18 17:29:47,717][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.75008.pt[0m
+[2025-10-18 17:30:03,959][main][INFO] - [94msamples 80128.0   training_loss 1420.08 training_loss_running_mean 1482.39 learning_rate 0.00020000 total_sec 264.2   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:30:04,084][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.80128.mdlus[0m
+[2025-10-18 17:30:04,208][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.80128.pt[0m
+[2025-10-18 17:30:20,642][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.85248.mdlus[0m
+[2025-10-18 17:30:20,774][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.85248.pt[0m
+[2025-10-18 17:30:36,658][main][INFO] - [94msamples 90112.0   training_loss 1403.81 training_loss_running_mean 1424.23 learning_rate 0.00020000 total_sec 296.9   sec_per_tick 0.9     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:30:36,809][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.90112.mdlus[0m
+[2025-10-18 17:30:36,922][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.90112.pt[0m
+[2025-10-18 17:30:53,651][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.95232.mdlus[0m
+[2025-10-18 17:30:53,777][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.95232.pt[0m
+[2025-10-18 17:31:09,526][main][INFO] - [94msamples 100096.0  training_loss 1564.06 training_loss_running_mean 1429.84 learning_rate 0.00020000 total_sec 329.8   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:31:09,653][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.100096.mdlus[0m
+[2025-10-18 17:31:09,794][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.100096.pt[0m
+[2025-10-18 17:31:26,593][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.105216.mdlus[0m
+[2025-10-18 17:31:26,730][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.105216.pt[0m
+[2025-10-18 17:31:42,441][main][INFO] - [94msamples 110080.0  training_loss 1335.32 training_loss_running_mean 1427.39 learning_rate 0.00020000 total_sec 362.7   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:31:42,579][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.110080.mdlus[0m
+[2025-10-18 17:31:42,710][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.110080.pt[0m
+[2025-10-18 17:31:59,439][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.115200.mdlus[0m
+[2025-10-18 17:31:59,558][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.115200.pt[0m
+[2025-10-18 17:32:15,259][main][INFO] - [94msamples 120064.0  training_loss 1500.92 training_loss_running_mean 1426.20 learning_rate 0.00020000 total_sec 395.5   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:32:15,373][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.120064.mdlus[0m
+[2025-10-18 17:32:15,501][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.120064.pt[0m
+[2025-10-18 17:32:32,190][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.125184.mdlus[0m
+[2025-10-18 17:32:32,319][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.125184.pt[0m
+[2025-10-18 17:32:48,162][main][INFO] - [94msamples 130048.0  training_loss 1324.35 training_loss_running_mean 1391.54 learning_rate 0.00020000 total_sec 428.4   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:32:48,302][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.130048.mdlus[0m
+[2025-10-18 17:32:48,426][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.130048.pt[0m
+[2025-10-18 17:33:05,175][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.135168.mdlus[0m
+[2025-10-18 17:33:05,307][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.135168.pt[0m
+[2025-10-18 17:33:21,070][main][INFO] - [94msamples 140032.0  training_loss 1261.64 training_loss_running_mean 1415.95 learning_rate 0.00020000 total_sec 461.3   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:33:21,191][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.140032.mdlus[0m
+[2025-10-18 17:33:21,298][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.140032.pt[0m
+[2025-10-18 17:33:38,134][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.145152.mdlus[0m
+[2025-10-18 17:33:38,257][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.145152.pt[0m
+[2025-10-18 17:33:54,018][main][INFO] - [94msamples 150016.0  training_loss 1257.58 training_loss_running_mean 1345.76 learning_rate 0.00020000 total_sec 494.3   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:33:54,143][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.150016.mdlus[0m
+[2025-10-18 17:33:54,282][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.150016.pt[0m
+[2025-10-18 17:34:11,068][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.155136.mdlus[0m
+[2025-10-18 17:34:11,190][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.155136.pt[0m
+[2025-10-18 17:34:26,972][main][INFO] - [94msamples 160000.0  training_loss 1368.01 training_loss_running_mean 1338.31 learning_rate 0.00020000 total_sec 527.2   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:34:27,094][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.160000.mdlus[0m
+[2025-10-18 17:34:27,233][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.160000.pt[0m
+[2025-10-18 17:34:44,076][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.165120.mdlus[0m
+[2025-10-18 17:34:44,195][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.165120.pt[0m
+[2025-10-18 17:35:00,882][main][INFO] - [94msamples 170240.0  training_loss 1210.17 training_loss_running_mean 1337.32 learning_rate 0.00020000 total_sec 561.1   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:35:01,007][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.170240.mdlus[0m
+[2025-10-18 17:35:01,123][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.170240.pt[0m
+[2025-10-18 17:35:17,051][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.175104.mdlus[0m
+[2025-10-18 17:35:17,186][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.175104.pt[0m
+[2025-10-18 17:35:33,765][main][INFO] - [94msamples 180224.0  training_loss 1302.24 training_loss_running_mean 1323.83 learning_rate 0.00020000 total_sec 594.0   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:35:33,897][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.180224.mdlus[0m
+[2025-10-18 17:35:34,011][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.180224.pt[0m
+[2025-10-18 17:35:49,934][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.185088.mdlus[0m
+[2025-10-18 17:35:50,069][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.185088.pt[0m
+[2025-10-18 17:36:06,634][main][INFO] - [94msamples 190208.0  training_loss 1296.73 training_loss_running_mean 1336.56 learning_rate 0.00020000 total_sec 626.9   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:36:06,772][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.190208.mdlus[0m
+[2025-10-18 17:36:06,907][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.190208.pt[0m
+[2025-10-18 17:36:22,848][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.195072.mdlus[0m
+[2025-10-18 17:36:22,971][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.195072.pt[0m
+[2025-10-18 17:36:39,642][main][INFO] - [94msamples 200192.0  training_loss 1264.42 training_loss_running_mean 1300.37 learning_rate 0.00020000 total_sec 659.9   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:36:39,777][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.200192.mdlus[0m
+[2025-10-18 17:36:39,914][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.200192.pt[0m
+[2025-10-18 17:36:55,839][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.205056.mdlus[0m
+[2025-10-18 17:36:55,963][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.205056.pt[0m
+[2025-10-18 17:37:12,606][main][INFO] - [94msamples 210176.0  training_loss 1256.39 training_loss_running_mean 1281.38 learning_rate 0.00020000 total_sec 692.8   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:37:12,733][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.210176.mdlus[0m
+[2025-10-18 17:37:12,849][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.210176.pt[0m
+[2025-10-18 17:37:28,837][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.215040.mdlus[0m
+[2025-10-18 17:37:28,977][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.215040.pt[0m
+[2025-10-18 17:37:45,594][main][INFO] - [94msamples 220160.0  training_loss 1329.66 training_loss_running_mean 1302.83 learning_rate 0.00020000 total_sec 725.8   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:37:45,723][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.220160.mdlus[0m
+[2025-10-18 17:37:45,850][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.220160.pt[0m
+[2025-10-18 17:38:01,850][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.225024.mdlus[0m
+[2025-10-18 17:38:01,989][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.225024.pt[0m
+[2025-10-18 17:38:18,556][main][INFO] - [94msamples 230144.0  training_loss 1362.66 training_loss_running_mean 1322.09 learning_rate 0.00020000 total_sec 758.8   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:38:18,679][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.230144.mdlus[0m
+[2025-10-18 17:38:18,805][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.230144.pt[0m
+[2025-10-18 17:38:34,782][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.235008.mdlus[0m
+[2025-10-18 17:38:34,917][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.235008.pt[0m
+[2025-10-18 17:38:51,335][main][INFO] - [94msamples 240128.0  training_loss 1495.95 training_loss_running_mean 1294.91 learning_rate 0.00020000 total_sec 791.6   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:38:51,455][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.240128.mdlus[0m
+[2025-10-18 17:38:51,598][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.240128.pt[0m
+[2025-10-18 17:39:07,795][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.245248.mdlus[0m
+[2025-10-18 17:39:07,927][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.245248.pt[0m
+[2025-10-18 17:39:23,406][main][INFO] - [94msamples 250112.0  training_loss 1194.65 training_loss_running_mean 1263.45 learning_rate 0.00020000 total_sec 823.6   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:39:23,531][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.250112.mdlus[0m
+[2025-10-18 17:39:23,644][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.250112.pt[0m
+[2025-10-18 17:39:40,220][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.255232.mdlus[0m
+[2025-10-18 17:39:40,379][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.255232.pt[0m
+[2025-10-18 17:39:56,115][main][INFO] - [94msamples 260096.0  training_loss 1310.88 training_loss_running_mean 1277.73 learning_rate 0.00020000 total_sec 856.4   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:39:56,257][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.260096.mdlus[0m
+[2025-10-18 17:39:56,394][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.260096.pt[0m
+[2025-10-18 17:40:12,902][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.265216.mdlus[0m
+[2025-10-18 17:40:13,039][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.265216.pt[0m
+[2025-10-18 17:40:28,498][main][INFO] - [94msamples 270080.0  training_loss 1137.19 training_loss_running_mean 1258.74 learning_rate 0.00020000 total_sec 888.7   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:40:28,637][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.270080.mdlus[0m
+[2025-10-18 17:40:28,775][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.270080.pt[0m
+[2025-10-18 17:40:45,289][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.275200.mdlus[0m
+[2025-10-18 17:40:45,432][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.275200.pt[0m
+[2025-10-18 17:41:00,962][main][INFO] - [94msamples 280064.0  training_loss 1188.38 training_loss_running_mean 1245.09 learning_rate 0.00020000 total_sec 921.2   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:41:01,097][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.280064.mdlus[0m
+[2025-10-18 17:41:01,240][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.280064.pt[0m
+[2025-10-18 17:41:17,674][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.285184.mdlus[0m
+[2025-10-18 17:41:17,811][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.285184.pt[0m
+[2025-10-18 17:41:33,347][main][INFO] - [94msamples 290048.0  training_loss 1149.95 training_loss_running_mean 1244.01 learning_rate 0.00020000 total_sec 953.6   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:41:33,493][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.290048.mdlus[0m
+[2025-10-18 17:41:33,635][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.290048.pt[0m
+[2025-10-18 17:41:50,105][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.295168.mdlus[0m
+[2025-10-18 17:41:50,241][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.295168.pt[0m
+[2025-10-18 17:42:05,798][main][INFO] - [94msamples 300032.0  training_loss 1246.92 training_loss_running_mean 1249.14 learning_rate 0.00020000 total_sec 986.0   sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:42:05,936][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.300032.mdlus[0m
+[2025-10-18 17:42:06,082][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.300032.pt[0m
+[2025-10-18 17:42:22,550][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.305152.mdlus[0m
+[2025-10-18 17:42:22,690][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.305152.pt[0m
+[2025-10-18 17:42:38,486][main][INFO] - [94msamples 310016.0  training_loss 1238.97 training_loss_running_mean 1251.01 learning_rate 0.00020000 total_sec 1018.7  sec_per_tick 0.9     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:42:38,625][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.310016.mdlus[0m
+[2025-10-18 17:42:38,754][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.310016.pt[0m
+[2025-10-18 17:42:55,429][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.315136.mdlus[0m
+[2025-10-18 17:42:55,555][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.315136.pt[0m
+[2025-10-18 17:43:11,322][main][INFO] - [94msamples 320000.0  training_loss 1277.77 training_loss_running_mean 1225.45 learning_rate 0.00020000 total_sec 1051.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:43:11,451][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.320000.mdlus[0m
+[2025-10-18 17:43:11,614][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.320000.pt[0m
+[2025-10-18 17:43:28,308][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.325120.mdlus[0m
+[2025-10-18 17:43:28,463][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.325120.pt[0m
+[2025-10-18 17:43:44,914][main][INFO] - [94msamples 330240.0  training_loss 1298.03 training_loss_running_mean 1201.47 learning_rate 0.00020000 total_sec 1085.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:43:45,047][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.330240.mdlus[0m
+[2025-10-18 17:43:45,165][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.330240.pt[0m
+[2025-10-18 17:44:01,217][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.335104.mdlus[0m
+[2025-10-18 17:44:01,353][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.335104.pt[0m
+[2025-10-18 17:44:17,839][main][INFO] - [94msamples 340224.0  training_loss 1236.97 training_loss_running_mean 1231.80 learning_rate 0.00020000 total_sec 1118.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:44:17,998][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.340224.mdlus[0m
+[2025-10-18 17:44:18,136][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.340224.pt[0m
+[2025-10-18 17:44:33,806][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.345088.mdlus[0m
+[2025-10-18 17:44:33,953][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.345088.pt[0m
+[2025-10-18 17:44:50,521][main][INFO] - [94msamples 350208.0  training_loss 1357.62 training_loss_running_mean 1224.56 learning_rate 0.00020000 total_sec 1150.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:44:50,661][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.350208.mdlus[0m
+[2025-10-18 17:44:50,806][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.350208.pt[0m
+[2025-10-18 17:45:06,575][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.355072.mdlus[0m
+[2025-10-18 17:45:06,718][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.355072.pt[0m
+[2025-10-18 17:45:23,150][main][INFO] - [94msamples 360192.0  training_loss 1189.39 training_loss_running_mean 1205.82 learning_rate 0.00020000 total_sec 1183.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:45:23,299][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.360192.mdlus[0m
+[2025-10-18 17:45:23,459][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.360192.pt[0m
+[2025-10-18 17:45:39,207][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.365056.mdlus[0m
+[2025-10-18 17:45:39,364][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.365056.pt[0m
+[2025-10-18 17:45:55,818][main][INFO] - [94msamples 370176.0  training_loss 1231.02 training_loss_running_mean 1209.84 learning_rate 0.00020000 total_sec 1216.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:45:55,965][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.370176.mdlus[0m
+[2025-10-18 17:45:56,114][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.370176.pt[0m
+[2025-10-18 17:46:12,076][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.375040.mdlus[0m
+[2025-10-18 17:46:12,244][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.375040.pt[0m
+[2025-10-18 17:46:28,694][main][INFO] - [94msamples 380160.0  training_loss 1312.34 training_loss_running_mean 1203.47 learning_rate 0.00020000 total_sec 1248.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:46:28,836][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.380160.mdlus[0m
+[2025-10-18 17:46:28,960][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.380160.pt[0m
+[2025-10-18 17:46:44,475][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.385024.mdlus[0m
+[2025-10-18 17:46:44,599][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.385024.pt[0m
+[2025-10-18 17:47:00,853][main][INFO] - [94msamples 390144.0  training_loss 1077.66 training_loss_running_mean 1211.12 learning_rate 0.00020000 total_sec 1281.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:47:00,973][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.390144.mdlus[0m
+[2025-10-18 17:47:01,101][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.390144.pt[0m
+[2025-10-18 17:47:16,666][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.395008.mdlus[0m
+[2025-10-18 17:47:16,791][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.395008.pt[0m
+[2025-10-18 17:47:32,945][main][INFO] - [94msamples 400128.0  training_loss 1206.55 training_loss_running_mean 1224.77 learning_rate 0.00020000 total_sec 1313.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:47:33,067][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.400128.mdlus[0m
+[2025-10-18 17:47:33,191][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.400128.pt[0m
+[2025-10-18 17:47:49,545][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.405248.mdlus[0m
+[2025-10-18 17:47:49,657][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.405248.pt[0m
+[2025-10-18 17:48:05,044][main][INFO] - [94msamples 410112.0  training_loss 1264.23 training_loss_running_mean 1178.40 learning_rate 0.00020000 total_sec 1345.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:48:05,176][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.410112.mdlus[0m
+[2025-10-18 17:48:05,307][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.410112.pt[0m
+[2025-10-18 17:48:21,789][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.415232.mdlus[0m
+[2025-10-18 17:48:21,906][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.415232.pt[0m
+[2025-10-18 17:48:37,316][main][INFO] - [94msamples 420096.0  training_loss 1036.17 training_loss_running_mean 1199.18 learning_rate 0.00020000 total_sec 1377.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:48:37,453][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.420096.mdlus[0m
+[2025-10-18 17:48:37,580][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.420096.pt[0m
+[2025-10-18 17:48:53,948][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.425216.mdlus[0m
+[2025-10-18 17:48:54,077][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.425216.pt[0m
+[2025-10-18 17:49:09,599][main][INFO] - [94msamples 430080.0  training_loss 1394.86 training_loss_running_mean 1198.04 learning_rate 0.00020000 total_sec 1409.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:49:09,728][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.430080.mdlus[0m
+[2025-10-18 17:49:09,858][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.430080.pt[0m
+[2025-10-18 17:49:26,271][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.435200.mdlus[0m
+[2025-10-18 17:49:26,405][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.435200.pt[0m
+[2025-10-18 17:49:41,843][main][INFO] - [94msamples 440064.0  training_loss 1210.14 training_loss_running_mean 1196.81 learning_rate 0.00020000 total_sec 1442.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:49:41,975][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.440064.mdlus[0m
+[2025-10-18 17:49:42,093][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.440064.pt[0m
+[2025-10-18 17:49:58,604][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.445184.mdlus[0m
+[2025-10-18 17:49:58,725][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.445184.pt[0m
+[2025-10-18 17:50:14,158][main][INFO] - [94msamples 450048.0  training_loss 1118.62 training_loss_running_mean 1193.63 learning_rate 0.00020000 total_sec 1474.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:50:14,302][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.450048.mdlus[0m
+[2025-10-18 17:50:14,413][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.450048.pt[0m
+[2025-10-18 17:50:31,082][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.455168.mdlus[0m
+[2025-10-18 17:50:31,205][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.455168.pt[0m
+[2025-10-18 17:50:46,931][main][INFO] - [94msamples 460032.0  training_loss 1323.77 training_loss_running_mean 1197.21 learning_rate 0.00020000 total_sec 1507.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:50:47,057][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.460032.mdlus[0m
+[2025-10-18 17:50:47,194][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.460032.pt[0m
+[2025-10-18 17:51:03,922][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.465152.mdlus[0m
+[2025-10-18 17:51:04,051][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.465152.pt[0m
+[2025-10-18 17:51:19,929][main][INFO] - [94msamples 470016.0  training_loss 1087.59 training_loss_running_mean 1183.77 learning_rate 0.00020000 total_sec 1540.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:51:20,074][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.470016.mdlus[0m
+[2025-10-18 17:51:20,201][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.470016.pt[0m
+[2025-10-18 17:51:36,968][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.475136.mdlus[0m
+[2025-10-18 17:51:37,101][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.475136.pt[0m
+[2025-10-18 17:51:52,918][main][INFO] - [94msamples 480000.0  training_loss 1170.21 training_loss_running_mean 1177.37 learning_rate 0.00020000 total_sec 1573.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:51:53,056][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.480000.mdlus[0m
+[2025-10-18 17:51:53,185][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.480000.pt[0m
+[2025-10-18 17:52:09,919][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.485120.mdlus[0m
+[2025-10-18 17:52:10,053][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.485120.pt[0m
+[2025-10-18 17:52:26,726][main][INFO] - [94msamples 490240.0  training_loss 1152.05 training_loss_running_mean 1132.07 learning_rate 0.00020000 total_sec 1607.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:52:26,864][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.490240.mdlus[0m
+[2025-10-18 17:52:26,997][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.490240.pt[0m
+[2025-10-18 17:52:42,858][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.495104.mdlus[0m
+[2025-10-18 17:52:42,991][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.495104.pt[0m
+[2025-10-18 17:52:59,652][main][INFO] - [94msamples 500224.0  training_loss 1129.83 training_loss_running_mean 1188.98 learning_rate 0.00020000 total_sec 1639.9  sec_per_tick 0.9     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:52:59,823][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.500224.mdlus[0m
+[2025-10-18 17:52:59,978][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.500224.pt[0m
+[2025-10-18 17:53:15,885][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.505088.mdlus[0m
+[2025-10-18 17:53:16,036][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.505088.pt[0m
+[2025-10-18 17:53:32,567][main][INFO] - [94msamples 510208.0  training_loss 1088.12 training_loss_running_mean 1174.08 learning_rate 0.00020000 total_sec 1672.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:53:32,700][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.510208.mdlus[0m
+[2025-10-18 17:53:32,840][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.510208.pt[0m
+[2025-10-18 17:53:48,682][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.515072.mdlus[0m
+[2025-10-18 17:53:48,832][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.515072.pt[0m
+[2025-10-18 17:54:05,440][main][INFO] - [94msamples 520192.0  training_loss 1125.97 training_loss_running_mean 1154.44 learning_rate 0.00020000 total_sec 1705.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:54:05,601][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.520192.mdlus[0m
+[2025-10-18 17:54:05,757][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.520192.pt[0m
+[2025-10-18 17:54:21,607][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.525056.mdlus[0m
+[2025-10-18 17:54:21,747][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.525056.pt[0m
+[2025-10-18 17:54:38,379][main][INFO] - [94msamples 530176.0  training_loss 1125.47 training_loss_running_mean 1178.60 learning_rate 0.00020000 total_sec 1738.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:54:38,539][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.530176.mdlus[0m
+[2025-10-18 17:54:38,693][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.530176.pt[0m
+[2025-10-18 17:54:54,423][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.535040.mdlus[0m
+[2025-10-18 17:54:54,570][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.535040.pt[0m
+[2025-10-18 17:55:10,785][main][INFO] - [94msamples 540160.0  training_loss 1253.51 training_loss_running_mean 1158.23 learning_rate 0.00020000 total_sec 1771.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:55:10,915][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.540160.mdlus[0m
+[2025-10-18 17:55:11,043][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.540160.pt[0m
+[2025-10-18 17:55:26,549][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.545024.mdlus[0m
+[2025-10-18 17:55:26,683][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.545024.pt[0m
+[2025-10-18 17:55:42,959][main][INFO] - [94msamples 550144.0  training_loss 1118.95 training_loss_running_mean 1158.58 learning_rate 0.00020000 total_sec 1803.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:55:43,084][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.550144.mdlus[0m
+[2025-10-18 17:55:43,205][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.550144.pt[0m
+[2025-10-18 17:55:58,729][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.555008.mdlus[0m
+[2025-10-18 17:55:58,848][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.555008.pt[0m
+[2025-10-18 17:56:15,027][main][INFO] - [94msamples 560128.0  training_loss 1074.28 training_loss_running_mean 1132.60 learning_rate 0.00020000 total_sec 1835.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:56:15,152][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.560128.mdlus[0m
+[2025-10-18 17:56:15,280][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.560128.pt[0m
+[2025-10-18 17:56:31,654][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.565248.mdlus[0m
+[2025-10-18 17:56:31,794][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.565248.pt[0m
+[2025-10-18 17:56:47,162][main][INFO] - [94msamples 570112.0  training_loss 1088.16 training_loss_running_mean 1138.18 learning_rate 0.00020000 total_sec 1867.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:56:47,297][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.570112.mdlus[0m
+[2025-10-18 17:56:47,422][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.570112.pt[0m
+[2025-10-18 17:57:03,816][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.575232.mdlus[0m
+[2025-10-18 17:57:03,932][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.575232.pt[0m
+[2025-10-18 17:57:19,364][main][INFO] - [94msamples 580096.0  training_loss 1116.83 training_loss_running_mean 1175.12 learning_rate 0.00020000 total_sec 1899.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:57:19,473][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.580096.mdlus[0m
+[2025-10-18 17:57:19,585][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.580096.pt[0m
+[2025-10-18 17:57:35,943][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.585216.mdlus[0m
+[2025-10-18 17:57:36,070][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.585216.pt[0m
+[2025-10-18 17:57:51,552][main][INFO] - [94msamples 590080.0  training_loss 1210.49 training_loss_running_mean 1137.74 learning_rate 0.00020000 total_sec 1931.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:57:51,685][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.590080.mdlus[0m
+[2025-10-18 17:57:51,824][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.590080.pt[0m
+[2025-10-18 17:58:08,155][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.595200.mdlus[0m
+[2025-10-18 17:58:08,277][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.595200.pt[0m
+[2025-10-18 17:58:23,628][main][INFO] - [94msamples 600064.0  training_loss 1092.22 training_loss_running_mean 1121.90 learning_rate 0.00020000 total_sec 1963.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:58:23,742][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.600064.mdlus[0m
+[2025-10-18 17:58:23,863][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.600064.pt[0m
+[2025-10-18 17:58:40,258][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.605184.mdlus[0m
+[2025-10-18 17:58:40,392][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.605184.pt[0m
+[2025-10-18 17:58:56,091][main][INFO] - [94msamples 610048.0  training_loss 1202.71 training_loss_running_mean 1162.83 learning_rate 0.00020000 total_sec 1996.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:58:56,243][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.610048.mdlus[0m
+[2025-10-18 17:58:56,395][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.610048.pt[0m
+[2025-10-18 17:59:12,896][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.615168.mdlus[0m
+[2025-10-18 17:59:13,018][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.615168.pt[0m
+[2025-10-18 17:59:28,514][main][INFO] - [94msamples 620032.0  training_loss 1119.44 training_loss_running_mean 1138.12 learning_rate 0.00020000 total_sec 2028.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 17:59:28,653][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.620032.mdlus[0m
+[2025-10-18 17:59:28,785][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.620032.pt[0m
+[2025-10-18 17:59:45,178][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.625152.mdlus[0m
+[2025-10-18 17:59:45,302][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.625152.pt[0m
+[2025-10-18 18:00:00,759][main][INFO] - [94msamples 630016.0  training_loss 1138.57 training_loss_running_mean 1146.19 learning_rate 0.00020000 total_sec 2061.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:00:00,910][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.630016.mdlus[0m
+[2025-10-18 18:00:01,031][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.630016.pt[0m
+[2025-10-18 18:00:17,502][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.635136.mdlus[0m
+[2025-10-18 18:00:17,630][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.635136.pt[0m
+[2025-10-18 18:00:33,019][main][INFO] - [94msamples 640000.0  training_loss 1090.73 training_loss_running_mean 1159.53 learning_rate 0.00020000 total_sec 2093.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:00:33,157][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.640000.mdlus[0m
+[2025-10-18 18:00:33,279][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.640000.pt[0m
+[2025-10-18 18:00:49,645][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.645120.mdlus[0m
+[2025-10-18 18:00:49,770][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.645120.pt[0m
+[2025-10-18 18:01:06,033][main][INFO] - [94msamples 650240.0  training_loss 1007.17 training_loss_running_mean 1132.53 learning_rate 0.00020000 total_sec 2126.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:01:06,151][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.650240.mdlus[0m
+[2025-10-18 18:01:06,274][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.650240.pt[0m
+[2025-10-18 18:01:21,945][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.655104.mdlus[0m
+[2025-10-18 18:01:22,073][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.655104.pt[0m
+[2025-10-18 18:01:38,328][main][INFO] - [94msamples 660224.0  training_loss 1065.85 training_loss_running_mean 1138.93 learning_rate 0.00020000 total_sec 2158.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:01:38,459][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.660224.mdlus[0m
+[2025-10-18 18:01:38,584][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.660224.pt[0m
+[2025-10-18 18:01:54,132][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.665088.mdlus[0m
+[2025-10-18 18:01:54,248][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.665088.pt[0m
+[2025-10-18 18:02:10,559][main][INFO] - [94msamples 670208.0  training_loss 1024.99 training_loss_running_mean 1111.84 learning_rate 0.00020000 total_sec 2190.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:02:10,700][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.670208.mdlus[0m
+[2025-10-18 18:02:10,825][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.670208.pt[0m
+[2025-10-18 18:02:26,338][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.675072.mdlus[0m
+[2025-10-18 18:02:26,469][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.675072.pt[0m
+[2025-10-18 18:02:42,766][main][INFO] - [94msamples 680192.0  training_loss 1067.06 training_loss_running_mean 1118.32 learning_rate 0.00020000 total_sec 2223.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:02:42,888][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.680192.mdlus[0m
+[2025-10-18 18:02:43,001][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.680192.pt[0m
+[2025-10-18 18:02:58,552][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.685056.mdlus[0m
+[2025-10-18 18:02:58,671][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.685056.pt[0m
+[2025-10-18 18:03:15,228][main][INFO] - [94msamples 690176.0  training_loss 1031.70 training_loss_running_mean 1122.90 learning_rate 0.00020000 total_sec 2255.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:03:15,363][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.690176.mdlus[0m
+[2025-10-18 18:03:15,485][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.690176.pt[0m
+[2025-10-18 18:03:31,495][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.695040.mdlus[0m
+[2025-10-18 18:03:31,624][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.695040.pt[0m
+[2025-10-18 18:03:48,274][main][INFO] - [94msamples 700160.0  training_loss 1071.55 training_loss_running_mean 1112.99 learning_rate 0.00020000 total_sec 2288.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:03:48,416][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.700160.mdlus[0m
+[2025-10-18 18:03:48,548][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.700160.pt[0m
+[2025-10-18 18:04:04,461][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.705024.mdlus[0m
+[2025-10-18 18:04:04,590][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.705024.pt[0m
+[2025-10-18 18:04:21,306][main][INFO] - [94msamples 710144.0  training_loss 1099.32 training_loss_running_mean 1125.74 learning_rate 0.00020000 total_sec 2321.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:04:21,435][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.710144.mdlus[0m
+[2025-10-18 18:04:21,573][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.710144.pt[0m
+[2025-10-18 18:04:37,443][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.715008.mdlus[0m
+[2025-10-18 18:04:37,576][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.715008.pt[0m
+[2025-10-18 18:04:54,306][main][INFO] - [94msamples 720128.0  training_loss 1069.33 training_loss_running_mean 1129.42 learning_rate 0.00020000 total_sec 2354.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:04:54,450][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.720128.mdlus[0m
+[2025-10-18 18:04:54,568][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.720128.pt[0m
+[2025-10-18 18:05:11,296][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.725248.mdlus[0m
+[2025-10-18 18:05:11,437][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.725248.pt[0m
+[2025-10-18 18:05:27,254][main][INFO] - [94msamples 730112.0  training_loss 1188.18 training_loss_running_mean 1127.99 learning_rate 0.00020000 total_sec 2387.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:05:27,390][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.730112.mdlus[0m
+[2025-10-18 18:05:27,529][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.730112.pt[0m
+[2025-10-18 18:05:44,300][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.735232.mdlus[0m
+[2025-10-18 18:05:44,433][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.735232.pt[0m
+[2025-10-18 18:06:00,156][main][INFO] - [94msamples 740096.0  training_loss 1151.34 training_loss_running_mean 1134.52 learning_rate 0.00020000 total_sec 2420.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:06:00,284][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.740096.mdlus[0m
+[2025-10-18 18:06:00,422][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.740096.pt[0m
+[2025-10-18 18:06:17,151][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.745216.mdlus[0m
+[2025-10-18 18:06:17,270][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.745216.pt[0m
+[2025-10-18 18:06:33,161][main][INFO] - [94msamples 750080.0  training_loss 1159.32 training_loss_running_mean 1105.72 learning_rate 0.00020000 total_sec 2453.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:06:33,283][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.750080.mdlus[0m
+[2025-10-18 18:06:33,428][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.750080.pt[0m
+[2025-10-18 18:06:50,282][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.755200.mdlus[0m
+[2025-10-18 18:06:50,432][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.755200.pt[0m
+[2025-10-18 18:07:06,291][main][INFO] - [94msamples 760064.0  training_loss 1218.40 training_loss_running_mean 1134.66 learning_rate 0.00020000 total_sec 2486.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:07:06,436][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.760064.mdlus[0m
+[2025-10-18 18:07:06,556][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.760064.pt[0m
+[2025-10-18 18:07:23,356][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.765184.mdlus[0m
+[2025-10-18 18:07:23,506][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.765184.pt[0m
+[2025-10-18 18:07:39,336][main][INFO] - [94msamples 770048.0  training_loss 1279.63 training_loss_running_mean 1147.29 learning_rate 0.00020000 total_sec 2519.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:07:39,457][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.770048.mdlus[0m
+[2025-10-18 18:07:39,579][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.770048.pt[0m
+[2025-10-18 18:07:56,327][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.775168.mdlus[0m
+[2025-10-18 18:07:56,471][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.775168.pt[0m
+[2025-10-18 18:08:12,198][main][INFO] - [94msamples 780032.0  training_loss 1331.03 training_loss_running_mean 1099.90 learning_rate 0.00020000 total_sec 2552.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:08:12,340][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.780032.mdlus[0m
+[2025-10-18 18:08:12,479][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.780032.pt[0m
+[2025-10-18 18:08:29,223][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.785152.mdlus[0m
+[2025-10-18 18:08:29,357][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.785152.pt[0m
+[2025-10-18 18:08:45,230][main][INFO] - [94msamples 790016.0  training_loss 1201.43 training_loss_running_mean 1119.73 learning_rate 0.00020000 total_sec 2585.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:08:45,359][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.790016.mdlus[0m
+[2025-10-18 18:08:45,480][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.790016.pt[0m
+[2025-10-18 18:09:02,167][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.795136.mdlus[0m
+[2025-10-18 18:09:02,295][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.795136.pt[0m
+[2025-10-18 18:09:18,091][main][INFO] - [94msamples 800000.0  training_loss 1237.11 training_loss_running_mean 1196.94 learning_rate 0.00020000 total_sec 2618.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:09:18,215][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.800000.mdlus[0m
+[2025-10-18 18:09:18,347][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.800000.pt[0m
+[2025-10-18 18:09:35,101][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.805120.mdlus[0m
+[2025-10-18 18:09:35,232][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.805120.pt[0m
+[2025-10-18 18:09:51,827][main][INFO] - [94msamples 810240.0  training_loss 1120.85 training_loss_running_mean 1125.46 learning_rate 0.00020000 total_sec 2652.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:09:51,961][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.810240.mdlus[0m
+[2025-10-18 18:09:52,093][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.810240.pt[0m
+[2025-10-18 18:10:08,018][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.815104.mdlus[0m
+[2025-10-18 18:10:08,144][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.815104.pt[0m
+[2025-10-18 18:10:24,720][main][INFO] - [94msamples 820224.0  training_loss 1047.68 training_loss_running_mean 1103.64 learning_rate 0.00020000 total_sec 2685.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:10:24,845][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.820224.mdlus[0m
+[2025-10-18 18:10:24,981][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.820224.pt[0m
+[2025-10-18 18:10:40,902][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.825088.mdlus[0m
+[2025-10-18 18:10:41,030][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.825088.pt[0m
+[2025-10-18 18:10:57,671][main][INFO] - [94msamples 830208.0  training_loss 1160.74 training_loss_running_mean 1086.51 learning_rate 0.00020000 total_sec 2717.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:10:57,800][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.830208.mdlus[0m
+[2025-10-18 18:10:57,934][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.830208.pt[0m
+[2025-10-18 18:11:13,802][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.835072.mdlus[0m
+[2025-10-18 18:11:13,936][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.835072.pt[0m
+[2025-10-18 18:11:30,504][main][INFO] - [94msamples 840192.0  training_loss 966.22  training_loss_running_mean 1111.73 learning_rate 0.00020000 total_sec 2750.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:11:30,634][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.840192.mdlus[0m
+[2025-10-18 18:11:30,757][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.840192.pt[0m
+[2025-10-18 18:11:46,668][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.845056.mdlus[0m
+[2025-10-18 18:11:46,807][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.845056.pt[0m
+[2025-10-18 18:12:03,320][main][INFO] - [94msamples 850176.0  training_loss 929.77  training_loss_running_mean 1095.96 learning_rate 0.00020000 total_sec 2783.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:12:03,466][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.850176.mdlus[0m
+[2025-10-18 18:12:03,593][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.850176.pt[0m
+[2025-10-18 18:12:19,468][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.855040.mdlus[0m
+[2025-10-18 18:12:19,589][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.855040.pt[0m
+[2025-10-18 18:12:36,248][main][INFO] - [94msamples 860160.0  training_loss 998.00  training_loss_running_mean 1109.07 learning_rate 0.00020000 total_sec 2816.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:12:36,379][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.860160.mdlus[0m
+[2025-10-18 18:12:36,514][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.860160.pt[0m
+[2025-10-18 18:12:52,379][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.865024.mdlus[0m
+[2025-10-18 18:12:52,509][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.865024.pt[0m
+[2025-10-18 18:13:09,273][main][INFO] - [94msamples 870144.0  training_loss 1025.89 training_loss_running_mean 1110.78 learning_rate 0.00020000 total_sec 2849.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:13:09,404][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.870144.mdlus[0m
+[2025-10-18 18:13:09,531][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.870144.pt[0m
+[2025-10-18 18:13:25,451][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.875008.mdlus[0m
+[2025-10-18 18:13:25,586][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.875008.pt[0m
+[2025-10-18 18:13:42,296][main][INFO] - [94msamples 880128.0  training_loss 1051.08 training_loss_running_mean 1096.09 learning_rate 0.00020000 total_sec 2882.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:13:42,434][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.880128.mdlus[0m
+[2025-10-18 18:13:42,567][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.880128.pt[0m
+[2025-10-18 18:13:59,401][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.885248.mdlus[0m
+[2025-10-18 18:13:59,533][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.885248.pt[0m
+[2025-10-18 18:14:15,247][main][INFO] - [94msamples 890112.0  training_loss 1077.50 training_loss_running_mean 1098.86 learning_rate 0.00020000 total_sec 2915.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:14:15,366][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.890112.mdlus[0m
+[2025-10-18 18:14:15,500][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.890112.pt[0m
+[2025-10-18 18:14:32,146][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.895232.mdlus[0m
+[2025-10-18 18:14:32,269][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.895232.pt[0m
+[2025-10-18 18:14:48,042][main][INFO] - [94msamples 900096.0  training_loss 1064.51 training_loss_running_mean 1106.79 learning_rate 0.00020000 total_sec 2948.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:14:48,176][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.900096.mdlus[0m
+[2025-10-18 18:14:48,322][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.900096.pt[0m
+[2025-10-18 18:15:05,000][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.905216.mdlus[0m
+[2025-10-18 18:15:05,122][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.905216.pt[0m
+[2025-10-18 18:15:20,938][main][INFO] - [94msamples 910080.0  training_loss 1051.80 training_loss_running_mean 1106.16 learning_rate 0.00020000 total_sec 2981.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:15:21,076][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.910080.mdlus[0m
+[2025-10-18 18:15:21,209][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.910080.pt[0m
+[2025-10-18 18:15:38,037][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.915200.mdlus[0m
+[2025-10-18 18:15:38,166][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.915200.pt[0m
+[2025-10-18 18:15:53,812][main][INFO] - [94msamples 920064.0  training_loss 1192.84 training_loss_running_mean 1105.02 learning_rate 0.00020000 total_sec 3014.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:15:53,945][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.920064.mdlus[0m
+[2025-10-18 18:15:54,070][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.920064.pt[0m
+[2025-10-18 18:16:10,800][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.925184.mdlus[0m
+[2025-10-18 18:16:10,922][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.925184.pt[0m
+[2025-10-18 18:16:26,677][main][INFO] - [94msamples 930048.0  training_loss 1167.22 training_loss_running_mean 1089.93 learning_rate 0.00020000 total_sec 3046.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:16:26,801][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.930048.mdlus[0m
+[2025-10-18 18:16:26,937][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.930048.pt[0m
+[2025-10-18 18:16:43,718][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.935168.mdlus[0m
+[2025-10-18 18:16:43,847][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.935168.pt[0m
+[2025-10-18 18:16:59,705][main][INFO] - [94msamples 940032.0  training_loss 1133.46 training_loss_running_mean 1083.38 learning_rate 0.00020000 total_sec 3079.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:16:59,847][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.940032.mdlus[0m
+[2025-10-18 18:16:59,970][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.940032.pt[0m
+[2025-10-18 18:17:16,646][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.945152.mdlus[0m
+[2025-10-18 18:17:16,774][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.945152.pt[0m
+[2025-10-18 18:17:32,510][main][INFO] - [94msamples 950016.0  training_loss 1153.87 training_loss_running_mean 1105.89 learning_rate 0.00020000 total_sec 3112.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:17:32,649][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.950016.mdlus[0m
+[2025-10-18 18:17:32,778][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.950016.pt[0m
+[2025-10-18 18:17:49,581][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.955136.mdlus[0m
+[2025-10-18 18:17:49,724][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.955136.pt[0m
+[2025-10-18 18:18:05,512][main][INFO] - [94msamples 960000.0  training_loss 1130.50 training_loss_running_mean 1103.42 learning_rate 0.00020000 total_sec 3145.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:18:05,630][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.960000.mdlus[0m
+[2025-10-18 18:18:05,764][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.960000.pt[0m
+[2025-10-18 18:18:22,474][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.965120.mdlus[0m
+[2025-10-18 18:18:22,599][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.965120.pt[0m
+[2025-10-18 18:18:39,224][main][INFO] - [94msamples 970240.0  training_loss 967.04  training_loss_running_mean 1101.44 learning_rate 0.00020000 total_sec 3179.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:18:39,358][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.970240.mdlus[0m
+[2025-10-18 18:18:39,480][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.970240.pt[0m
+[2025-10-18 18:18:55,358][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.975104.mdlus[0m
+[2025-10-18 18:18:55,482][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.975104.pt[0m
+[2025-10-18 18:19:12,141][main][INFO] - [94msamples 980224.0  training_loss 1128.86 training_loss_running_mean 1093.16 learning_rate 0.00020000 total_sec 3212.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:19:12,281][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.980224.mdlus[0m
+[2025-10-18 18:19:12,396][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.980224.pt[0m
+[2025-10-18 18:19:28,314][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.985088.mdlus[0m
+[2025-10-18 18:19:28,466][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.985088.pt[0m
+[2025-10-18 18:19:45,039][main][INFO] - [94msamples 990208.0  training_loss 1007.73 training_loss_running_mean 1075.20 learning_rate 0.00020000 total_sec 3245.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:19:45,156][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.990208.mdlus[0m
+[2025-10-18 18:19:45,281][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.990208.pt[0m
+[2025-10-18 18:20:01,163][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.995072.mdlus[0m
+[2025-10-18 18:20:01,303][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.995072.pt[0m
+[2025-10-18 18:20:17,866][main][INFO] - [94msamples 1000192.0 training_loss 1095.83 training_loss_running_mean 1095.11 learning_rate 0.00020000 total_sec 3278.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:20:17,984][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1000192.mdlus[0m
+[2025-10-18 18:20:18,116][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1000192.pt[0m
+[2025-10-18 18:20:33,923][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1005056.mdlus[0m
+[2025-10-18 18:20:34,046][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1005056.pt[0m
+[2025-10-18 18:20:50,652][main][INFO] - [94msamples 1010176.0 training_loss 1184.03 training_loss_running_mean 1081.90 learning_rate 0.00020000 total_sec 3310.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:20:50,791][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1010176.mdlus[0m
+[2025-10-18 18:20:50,911][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1010176.pt[0m
+[2025-10-18 18:21:06,865][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1015040.mdlus[0m
+[2025-10-18 18:21:06,979][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1015040.pt[0m
+[2025-10-18 18:21:23,554][main][INFO] - [94msamples 1020160.0 training_loss 964.72  training_loss_running_mean 1076.45 learning_rate 0.00020000 total_sec 3343.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:21:23,689][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1020160.mdlus[0m
+[2025-10-18 18:21:23,804][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1020160.pt[0m
+[2025-10-18 18:21:39,695][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1025024.mdlus[0m
+[2025-10-18 18:21:39,829][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1025024.pt[0m
+[2025-10-18 18:21:56,424][main][INFO] - [94msamples 1030144.0 training_loss 1091.88 training_loss_running_mean 1077.08 learning_rate 0.00020000 total_sec 3376.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:21:56,553][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1030144.mdlus[0m
+[2025-10-18 18:21:56,673][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1030144.pt[0m
+[2025-10-18 18:22:12,587][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1035008.mdlus[0m
+[2025-10-18 18:22:12,719][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1035008.pt[0m
+[2025-10-18 18:22:29,350][main][INFO] - [94msamples 1040128.0 training_loss 1036.31 training_loss_running_mean 1075.02 learning_rate 0.00020000 total_sec 3409.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:22:29,502][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1040128.mdlus[0m
+[2025-10-18 18:22:29,626][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1040128.pt[0m
+[2025-10-18 18:22:46,418][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1045248.mdlus[0m
+[2025-10-18 18:22:46,542][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1045248.pt[0m
+[2025-10-18 18:23:02,225][main][INFO] - [94msamples 1050112.0 training_loss 1076.45 training_loss_running_mean 1060.76 learning_rate 0.00020000 total_sec 3442.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:23:02,368][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1050112.mdlus[0m
+[2025-10-18 18:23:02,509][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1050112.pt[0m
+[2025-10-18 18:23:19,187][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1055232.mdlus[0m
+[2025-10-18 18:23:19,323][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1055232.pt[0m
+[2025-10-18 18:23:35,127][main][INFO] - [94msamples 1060096.0 training_loss 1074.55 training_loss_running_mean 1107.21 learning_rate 0.00020000 total_sec 3475.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:23:35,263][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1060096.mdlus[0m
+[2025-10-18 18:23:35,399][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1060096.pt[0m
+[2025-10-18 18:23:52,209][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1065216.mdlus[0m
+[2025-10-18 18:23:52,344][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1065216.pt[0m
+[2025-10-18 18:24:08,136][main][INFO] - [94msamples 1070080.0 training_loss 1040.85 training_loss_running_mean 1102.79 learning_rate 0.00020000 total_sec 3508.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:24:08,261][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1070080.mdlus[0m
+[2025-10-18 18:24:08,375][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1070080.pt[0m
+[2025-10-18 18:24:25,165][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1075200.mdlus[0m
+[2025-10-18 18:24:25,289][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1075200.pt[0m
+[2025-10-18 18:24:41,024][main][INFO] - [94msamples 1080064.0 training_loss 1121.58 training_loss_running_mean 1077.34 learning_rate 0.00020000 total_sec 3541.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:24:41,144][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1080064.mdlus[0m
+[2025-10-18 18:24:41,285][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1080064.pt[0m
+[2025-10-18 18:24:58,084][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1085184.mdlus[0m
+[2025-10-18 18:24:58,209][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1085184.pt[0m
+[2025-10-18 18:25:14,053][main][INFO] - [94msamples 1090048.0 training_loss 1019.62 training_loss_running_mean 1075.78 learning_rate 0.00020000 total_sec 3574.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:25:14,185][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1090048.mdlus[0m
+[2025-10-18 18:25:14,316][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1090048.pt[0m
+[2025-10-18 18:25:31,041][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1095168.mdlus[0m
+[2025-10-18 18:25:31,181][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1095168.pt[0m
+[2025-10-18 18:25:47,016][main][INFO] - [94msamples 1100032.0 training_loss 1068.69 training_loss_running_mean 1065.65 learning_rate 0.00020000 total_sec 3607.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:25:47,144][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1100032.mdlus[0m
+[2025-10-18 18:25:47,282][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1100032.pt[0m
+[2025-10-18 18:26:04,135][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1105152.mdlus[0m
+[2025-10-18 18:26:04,268][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1105152.pt[0m
+[2025-10-18 18:26:20,013][main][INFO] - [94msamples 1110016.0 training_loss 1118.60 training_loss_running_mean 1099.37 learning_rate 0.00020000 total_sec 3640.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:26:20,153][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1110016.mdlus[0m
+[2025-10-18 18:26:20,283][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1110016.pt[0m
+[2025-10-18 18:26:37,054][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1115136.mdlus[0m
+[2025-10-18 18:26:37,181][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1115136.pt[0m
+[2025-10-18 18:26:53,024][main][INFO] - [94msamples 1120000.0 training_loss 1083.10 training_loss_running_mean 1102.46 learning_rate 0.00020000 total_sec 3673.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:26:53,151][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1120000.mdlus[0m
+[2025-10-18 18:26:53,306][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1120000.pt[0m
+[2025-10-18 18:27:10,054][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1125120.mdlus[0m
+[2025-10-18 18:27:10,176][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1125120.pt[0m
+[2025-10-18 18:27:26,801][main][INFO] - [94msamples 1130240.0 training_loss 1121.48 training_loss_running_mean 1083.24 learning_rate 0.00020000 total_sec 3707.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:27:26,936][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1130240.mdlus[0m
+[2025-10-18 18:27:27,066][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1130240.pt[0m
+[2025-10-18 18:27:42,842][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1135104.mdlus[0m
+[2025-10-18 18:27:42,970][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1135104.pt[0m
+[2025-10-18 18:27:59,576][main][INFO] - [94msamples 1140224.0 training_loss 1098.83 training_loss_running_mean 1074.63 learning_rate 0.00020000 total_sec 3739.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:27:59,715][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1140224.mdlus[0m
+[2025-10-18 18:27:59,842][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1140224.pt[0m
+[2025-10-18 18:28:15,783][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1145088.mdlus[0m
+[2025-10-18 18:28:15,912][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1145088.pt[0m
+[2025-10-18 18:28:32,453][main][INFO] - [94msamples 1150208.0 training_loss 1053.44 training_loss_running_mean 1062.07 learning_rate 0.00020000 total_sec 3772.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:28:32,576][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1150208.mdlus[0m
+[2025-10-18 18:28:32,719][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1150208.pt[0m
+[2025-10-18 18:28:48,717][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1155072.mdlus[0m
+[2025-10-18 18:28:48,837][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1155072.pt[0m
+[2025-10-18 18:29:05,516][main][INFO] - [94msamples 1160192.0 training_loss 942.76  training_loss_running_mean 1059.89 learning_rate 0.00020000 total_sec 3805.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:29:05,647][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1160192.mdlus[0m
+[2025-10-18 18:29:05,790][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1160192.pt[0m
+[2025-10-18 18:29:21,691][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1165056.mdlus[0m
+[2025-10-18 18:29:21,817][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1165056.pt[0m
+[2025-10-18 18:29:38,445][main][INFO] - [94msamples 1170176.0 training_loss 1108.88 training_loss_running_mean 1095.59 learning_rate 0.00020000 total_sec 3838.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:29:38,581][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1170176.mdlus[0m
+[2025-10-18 18:29:38,707][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1170176.pt[0m
+[2025-10-18 18:29:54,602][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1175040.mdlus[0m
+[2025-10-18 18:29:54,743][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1175040.pt[0m
+[2025-10-18 18:30:11,296][main][INFO] - [94msamples 1180160.0 training_loss 1025.05 training_loss_running_mean 1083.02 learning_rate 0.00020000 total_sec 3871.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:30:11,409][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1180160.mdlus[0m
+[2025-10-18 18:30:11,526][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1180160.pt[0m
+[2025-10-18 18:30:27,486][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1185024.mdlus[0m
+[2025-10-18 18:30:27,618][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1185024.pt[0m
+[2025-10-18 18:30:44,203][main][INFO] - [94msamples 1190144.0 training_loss 1141.58 training_loss_running_mean 1096.44 learning_rate 0.00020000 total_sec 3904.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:30:44,350][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1190144.mdlus[0m
+[2025-10-18 18:30:44,483][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1190144.pt[0m
+[2025-10-18 18:31:00,448][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1195008.mdlus[0m
+[2025-10-18 18:31:00,565][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1195008.pt[0m
+[2025-10-18 18:31:17,270][main][INFO] - [94msamples 1200128.0 training_loss 1140.73 training_loss_running_mean 1072.45 learning_rate 0.00020000 total_sec 3937.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:31:17,403][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1200128.mdlus[0m
+[2025-10-18 18:31:17,542][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1200128.pt[0m
+[2025-10-18 18:31:34,316][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1205248.mdlus[0m
+[2025-10-18 18:31:34,448][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1205248.pt[0m
+[2025-10-18 18:31:50,199][main][INFO] - [94msamples 1210112.0 training_loss 1104.85 training_loss_running_mean 1086.31 learning_rate 0.00020000 total_sec 3970.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:31:50,331][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1210112.mdlus[0m
+[2025-10-18 18:31:50,464][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1210112.pt[0m
+[2025-10-18 18:32:07,223][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1215232.mdlus[0m
+[2025-10-18 18:32:07,355][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1215232.pt[0m
+[2025-10-18 18:32:22,946][main][INFO] - [94msamples 1220096.0 training_loss 991.33  training_loss_running_mean 1063.51 learning_rate 0.00020000 total_sec 4003.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:32:23,064][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1220096.mdlus[0m
+[2025-10-18 18:32:23,181][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1220096.pt[0m
+[2025-10-18 18:32:39,510][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1225216.mdlus[0m
+[2025-10-18 18:32:39,632][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1225216.pt[0m
+[2025-10-18 18:32:55,413][main][INFO] - [94msamples 1230080.0 training_loss 1093.13 training_loss_running_mean 1088.62 learning_rate 0.00020000 total_sec 4035.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:32:55,571][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1230080.mdlus[0m
+[2025-10-18 18:32:55,707][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1230080.pt[0m
+[2025-10-18 18:33:12,387][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1235200.mdlus[0m
+[2025-10-18 18:33:12,515][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1235200.pt[0m
+[2025-10-18 18:33:28,370][main][INFO] - [94msamples 1240064.0 training_loss 1110.31 training_loss_running_mean 1084.84 learning_rate 0.00020000 total_sec 4068.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:33:28,501][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1240064.mdlus[0m
+[2025-10-18 18:33:28,626][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1240064.pt[0m
+[2025-10-18 18:33:45,407][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1245184.mdlus[0m
+[2025-10-18 18:33:45,549][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1245184.pt[0m
+[2025-10-18 18:34:01,396][main][INFO] - [94msamples 1250048.0 training_loss 1153.05 training_loss_running_mean 1069.26 learning_rate 0.00020000 total_sec 4101.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:34:01,538][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1250048.mdlus[0m
+[2025-10-18 18:34:01,665][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1250048.pt[0m
+[2025-10-18 18:34:18,475][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1255168.mdlus[0m
+[2025-10-18 18:34:18,614][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1255168.pt[0m
+[2025-10-18 18:34:34,261][main][INFO] - [94msamples 1260032.0 training_loss 1115.70 training_loss_running_mean 1055.52 learning_rate 0.00020000 total_sec 4134.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:34:34,382][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1260032.mdlus[0m
+[2025-10-18 18:34:34,502][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1260032.pt[0m
+[2025-10-18 18:34:51,206][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1265152.mdlus[0m
+[2025-10-18 18:34:51,329][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1265152.pt[0m
+[2025-10-18 18:35:07,070][main][INFO] - [94msamples 1270016.0 training_loss 1019.17 training_loss_running_mean 1066.74 learning_rate 0.00020000 total_sec 4167.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:35:07,200][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1270016.mdlus[0m
+[2025-10-18 18:35:07,333][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1270016.pt[0m
+[2025-10-18 18:35:23,983][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1275136.mdlus[0m
+[2025-10-18 18:35:24,104][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1275136.pt[0m
+[2025-10-18 18:35:39,948][main][INFO] - [94msamples 1280000.0 training_loss 1220.08 training_loss_running_mean 1039.08 learning_rate 0.00020000 total_sec 4200.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:35:40,080][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1280000.mdlus[0m
+[2025-10-18 18:35:40,197][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1280000.pt[0m
+[2025-10-18 18:35:56,901][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1285120.mdlus[0m
+[2025-10-18 18:35:57,043][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1285120.pt[0m
+[2025-10-18 18:36:13,627][main][INFO] - [94msamples 1290240.0 training_loss 1113.48 training_loss_running_mean 1053.96 learning_rate 0.00020000 total_sec 4233.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.82   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:36:13,760][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1290240.mdlus[0m
+[2025-10-18 18:36:13,888][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1290240.pt[0m
+[2025-10-18 18:36:29,834][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1295104.mdlus[0m
+[2025-10-18 18:36:29,962][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1295104.pt[0m
+[2025-10-18 18:36:46,524][main][INFO] - [94msamples 1300224.0 training_loss 1014.05 training_loss_running_mean 1069.38 learning_rate 0.00020000 total_sec 4266.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:36:46,670][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1300224.mdlus[0m
+[2025-10-18 18:36:46,820][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1300224.pt[0m
+[2025-10-18 18:37:02,826][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1305088.mdlus[0m
+[2025-10-18 18:37:02,951][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1305088.pt[0m
+[2025-10-18 18:37:19,615][main][INFO] - [94msamples 1310208.0 training_loss 1208.85 training_loss_running_mean 1059.90 learning_rate 0.00020000 total_sec 4299.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:37:19,759][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1310208.mdlus[0m
+[2025-10-18 18:37:19,898][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1310208.pt[0m
+[2025-10-18 18:37:35,727][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1315072.mdlus[0m
+[2025-10-18 18:37:35,857][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1315072.pt[0m
+[2025-10-18 18:37:52,460][main][INFO] - [94msamples 1320192.0 training_loss 908.70  training_loss_running_mean 1033.71 learning_rate 0.00020000 total_sec 4332.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:37:52,596][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1320192.mdlus[0m
+[2025-10-18 18:37:52,721][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1320192.pt[0m
+[2025-10-18 18:38:08,695][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1325056.mdlus[0m
+[2025-10-18 18:38:08,817][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1325056.pt[0m
+[2025-10-18 18:38:25,388][main][INFO] - [94msamples 1330176.0 training_loss 1046.34 training_loss_running_mean 1046.05 learning_rate 0.00020000 total_sec 4365.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:38:25,519][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1330176.mdlus[0m
+[2025-10-18 18:38:25,650][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1330176.pt[0m
+[2025-10-18 18:38:41,634][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1335040.mdlus[0m
+[2025-10-18 18:38:41,758][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1335040.pt[0m
+[2025-10-18 18:38:58,377][main][INFO] - [94msamples 1340160.0 training_loss 1053.08 training_loss_running_mean 1049.11 learning_rate 0.00020000 total_sec 4398.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:38:58,499][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1340160.mdlus[0m
+[2025-10-18 18:38:58,622][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1340160.pt[0m
+[2025-10-18 18:39:14,477][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1345024.mdlus[0m
+[2025-10-18 18:39:14,616][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1345024.pt[0m
+[2025-10-18 18:39:31,316][main][INFO] - [94msamples 1350144.0 training_loss 952.40  training_loss_running_mean 1046.50 learning_rate 0.00020000 total_sec 4431.6  sec_per_tick 0.9     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:39:31,452][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1350144.mdlus[0m
+[2025-10-18 18:39:31,600][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1350144.pt[0m
+[2025-10-18 18:39:47,515][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1355008.mdlus[0m
+[2025-10-18 18:39:47,649][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1355008.pt[0m
+[2025-10-18 18:40:04,374][main][INFO] - [94msamples 1360128.0 training_loss 1104.28 training_loss_running_mean 1064.81 learning_rate 0.00020000 total_sec 4464.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:40:04,520][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1360128.mdlus[0m
+[2025-10-18 18:40:04,648][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1360128.pt[0m
+[2025-10-18 18:40:21,382][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1365248.mdlus[0m
+[2025-10-18 18:40:21,518][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1365248.pt[0m
+[2025-10-18 18:40:37,289][main][INFO] - [94msamples 1370112.0 training_loss 1110.60 training_loss_running_mean 1065.73 learning_rate 0.00020000 total_sec 4497.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:40:37,429][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1370112.mdlus[0m
+[2025-10-18 18:40:37,560][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1370112.pt[0m
+[2025-10-18 18:40:54,407][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1375232.mdlus[0m
+[2025-10-18 18:40:54,538][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1375232.pt[0m
+[2025-10-18 18:41:10,220][main][INFO] - [94msamples 1380096.0 training_loss 1030.47 training_loss_running_mean 1038.40 learning_rate 0.00020000 total_sec 4530.5  sec_per_tick 0.9     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:41:10,369][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1380096.mdlus[0m
+[2025-10-18 18:41:10,496][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1380096.pt[0m
+[2025-10-18 18:41:27,199][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1385216.mdlus[0m
+[2025-10-18 18:41:27,327][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1385216.pt[0m
+[2025-10-18 18:41:43,177][main][INFO] - [94msamples 1390080.0 training_loss 1044.61 training_loss_running_mean 1066.10 learning_rate 0.00020000 total_sec 4563.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:41:43,300][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1390080.mdlus[0m
+[2025-10-18 18:41:43,426][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1390080.pt[0m
+[2025-10-18 18:42:00,143][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1395200.mdlus[0m
+[2025-10-18 18:42:00,280][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1395200.pt[0m
+[2025-10-18 18:42:15,971][main][INFO] - [94msamples 1400064.0 training_loss 1022.37 training_loss_running_mean 1073.67 learning_rate 0.00020000 total_sec 4596.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:42:16,088][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1400064.mdlus[0m
+[2025-10-18 18:42:16,225][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1400064.pt[0m
+[2025-10-18 18:42:32,994][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1405184.mdlus[0m
+[2025-10-18 18:42:33,129][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1405184.pt[0m
+[2025-10-18 18:42:48,832][main][INFO] - [94msamples 1410048.0 training_loss 992.64  training_loss_running_mean 1056.86 learning_rate 0.00020000 total_sec 4629.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:42:48,967][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1410048.mdlus[0m
+[2025-10-18 18:42:49,095][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1410048.pt[0m
+[2025-10-18 18:43:05,838][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1415168.mdlus[0m
+[2025-10-18 18:43:05,968][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1415168.pt[0m
+[2025-10-18 18:43:21,742][main][INFO] - [94msamples 1420032.0 training_loss 1201.29 training_loss_running_mean 1051.97 learning_rate 0.00020000 total_sec 4662.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:43:21,875][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1420032.mdlus[0m
+[2025-10-18 18:43:22,006][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1420032.pt[0m
+[2025-10-18 18:43:38,849][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1425152.mdlus[0m
+[2025-10-18 18:43:38,961][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1425152.pt[0m
+[2025-10-18 18:43:54,852][main][INFO] - [94msamples 1430016.0 training_loss 937.49  training_loss_running_mean 1024.14 learning_rate 0.00020000 total_sec 4695.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:43:54,985][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1430016.mdlus[0m
+[2025-10-18 18:43:55,101][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1430016.pt[0m
+[2025-10-18 18:44:11,800][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1435136.mdlus[0m
+[2025-10-18 18:44:11,927][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1435136.pt[0m
+[2025-10-18 18:44:27,681][main][INFO] - [94msamples 1440000.0 training_loss 1076.22 training_loss_running_mean 1040.03 learning_rate 0.00020000 total_sec 4727.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:44:27,817][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1440000.mdlus[0m
+[2025-10-18 18:44:27,950][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1440000.pt[0m
+[2025-10-18 18:44:44,648][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1445120.mdlus[0m
+[2025-10-18 18:44:44,790][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1445120.pt[0m
+[2025-10-18 18:45:01,346][main][INFO] - [94msamples 1450240.0 training_loss 1232.61 training_loss_running_mean 1073.73 learning_rate 0.00020000 total_sec 4761.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:45:01,475][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1450240.mdlus[0m
+[2025-10-18 18:45:01,607][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1450240.pt[0m
+[2025-10-18 18:45:17,533][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1455104.mdlus[0m
+[2025-10-18 18:45:17,650][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1455104.pt[0m
+[2025-10-18 18:45:34,210][main][INFO] - [94msamples 1460224.0 training_loss 955.10  training_loss_running_mean 1042.23 learning_rate 0.00020000 total_sec 4794.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:45:34,349][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1460224.mdlus[0m
+[2025-10-18 18:45:34,488][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1460224.pt[0m
+[2025-10-18 18:45:50,305][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1465088.mdlus[0m
+[2025-10-18 18:45:50,423][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1465088.pt[0m
+[2025-10-18 18:46:07,063][main][INFO] - [94msamples 1470208.0 training_loss 1001.70 training_loss_running_mean 1032.76 learning_rate 0.00020000 total_sec 4827.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:46:07,198][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1470208.mdlus[0m
+[2025-10-18 18:46:07,323][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1470208.pt[0m
+[2025-10-18 18:46:23,227][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1475072.mdlus[0m
+[2025-10-18 18:46:23,566][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1475072.pt[0m
+[2025-10-18 18:46:40,214][main][INFO] - [94msamples 1480192.0 training_loss 1060.99 training_loss_running_mean 1052.79 learning_rate 0.00020000 total_sec 4860.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:46:40,353][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1480192.mdlus[0m
+[2025-10-18 18:46:40,485][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1480192.pt[0m
+[2025-10-18 18:46:56,458][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1485056.mdlus[0m
+[2025-10-18 18:46:56,597][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1485056.pt[0m
+[2025-10-18 18:47:13,078][main][INFO] - [94msamples 1490176.0 training_loss 1106.51 training_loss_running_mean 1052.77 learning_rate 0.00020000 total_sec 4893.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:47:13,219][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1490176.mdlus[0m
+[2025-10-18 18:47:13,355][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1490176.pt[0m
+[2025-10-18 18:47:29,205][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1495040.mdlus[0m
+[2025-10-18 18:47:29,335][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1495040.pt[0m
+[2025-10-18 18:47:46,017][main][INFO] - [94msamples 1500160.0 training_loss 960.79  training_loss_running_mean 1017.15 learning_rate 0.00020000 total_sec 4926.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:47:46,136][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1500160.mdlus[0m
+[2025-10-18 18:47:46,286][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1500160.pt[0m
+[2025-10-18 18:48:02,090][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1505024.mdlus[0m
+[2025-10-18 18:48:02,221][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1505024.pt[0m
+[2025-10-18 18:48:18,861][main][INFO] - [94msamples 1510144.0 training_loss 1128.86 training_loss_running_mean 1067.52 learning_rate 0.00020000 total_sec 4959.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:48:19,002][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1510144.mdlus[0m
+[2025-10-18 18:48:19,126][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1510144.pt[0m
+[2025-10-18 18:48:35,015][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1515008.mdlus[0m
+[2025-10-18 18:48:35,156][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1515008.pt[0m
+[2025-10-18 18:48:51,767][main][INFO] - [94msamples 1520128.0 training_loss 1062.83 training_loss_running_mean 1052.98 learning_rate 0.00020000 total_sec 4992.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:48:51,912][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1520128.mdlus[0m
+[2025-10-18 18:48:52,046][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1520128.pt[0m
+[2025-10-18 18:49:08,879][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1525248.mdlus[0m
+[2025-10-18 18:49:09,020][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1525248.pt[0m
+[2025-10-18 18:49:24,758][main][INFO] - [94msamples 1530112.0 training_loss 955.55  training_loss_running_mean 1019.90 learning_rate 0.00020000 total_sec 5025.0  sec_per_tick 0.9     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:49:24,888][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1530112.mdlus[0m
+[2025-10-18 18:49:25,009][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1530112.pt[0m
+[2025-10-18 18:49:41,818][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1535232.mdlus[0m
+[2025-10-18 18:49:41,956][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1535232.pt[0m
+[2025-10-18 18:49:57,786][main][INFO] - [94msamples 1540096.0 training_loss 1008.54 training_loss_running_mean 1041.35 learning_rate 0.00020000 total_sec 5058.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:49:57,911][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1540096.mdlus[0m
+[2025-10-18 18:49:58,043][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1540096.pt[0m
+[2025-10-18 18:50:14,771][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1545216.mdlus[0m
+[2025-10-18 18:50:14,915][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1545216.pt[0m
+[2025-10-18 18:50:30,643][main][INFO] - [94msamples 1550080.0 training_loss 947.59  training_loss_running_mean 1041.67 learning_rate 0.00020000 total_sec 5090.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:50:30,777][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1550080.mdlus[0m
+[2025-10-18 18:50:30,901][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1550080.pt[0m
+[2025-10-18 18:50:47,626][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1555200.mdlus[0m
+[2025-10-18 18:50:47,763][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1555200.pt[0m
+[2025-10-18 18:51:03,522][main][INFO] - [94msamples 1560064.0 training_loss 1030.69 training_loss_running_mean 1033.59 learning_rate 0.00020000 total_sec 5123.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:51:03,649][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1560064.mdlus[0m
+[2025-10-18 18:51:03,800][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1560064.pt[0m
+[2025-10-18 18:51:20,619][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1565184.mdlus[0m
+[2025-10-18 18:51:20,751][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1565184.pt[0m
+[2025-10-18 18:51:36,616][main][INFO] - [94msamples 1570048.0 training_loss 1037.51 training_loss_running_mean 1034.33 learning_rate 0.00020000 total_sec 5156.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:51:36,749][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1570048.mdlus[0m
+[2025-10-18 18:51:36,885][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1570048.pt[0m
+[2025-10-18 18:51:53,637][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1575168.mdlus[0m
+[2025-10-18 18:51:53,767][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1575168.pt[0m
+[2025-10-18 18:52:09,682][main][INFO] - [94msamples 1580032.0 training_loss 955.06  training_loss_running_mean 1023.73 learning_rate 0.00020000 total_sec 5189.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:52:09,819][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1580032.mdlus[0m
+[2025-10-18 18:52:09,947][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1580032.pt[0m
+[2025-10-18 18:52:26,746][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1585152.mdlus[0m
+[2025-10-18 18:52:26,871][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1585152.pt[0m
+[2025-10-18 18:52:42,631][main][INFO] - [94msamples 1590016.0 training_loss 955.61  training_loss_running_mean 1058.88 learning_rate 0.00020000 total_sec 5222.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:52:42,762][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1590016.mdlus[0m
+[2025-10-18 18:52:42,902][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1590016.pt[0m
+[2025-10-18 18:52:59,701][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1595136.mdlus[0m
+[2025-10-18 18:52:59,845][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1595136.pt[0m
+[2025-10-18 18:53:15,448][main][INFO] - [94msamples 1600000.0 training_loss 1008.51 training_loss_running_mean 1067.10 learning_rate 0.00020000 total_sec 5255.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:53:15,597][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1600000.mdlus[0m
+[2025-10-18 18:53:15,728][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1600000.pt[0m
+[2025-10-18 18:53:32,520][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1605120.mdlus[0m
+[2025-10-18 18:53:32,641][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1605120.pt[0m
+[2025-10-18 18:53:49,290][main][INFO] - [94msamples 1610240.0 training_loss 1172.61 training_loss_running_mean 1062.80 learning_rate 0.00020000 total_sec 5289.5  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:53:49,439][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1610240.mdlus[0m
+[2025-10-18 18:53:49,569][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1610240.pt[0m
+[2025-10-18 18:54:05,497][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1615104.mdlus[0m
+[2025-10-18 18:54:05,629][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1615104.pt[0m
+[2025-10-18 18:54:22,346][main][INFO] - [94msamples 1620224.0 training_loss 1208.77 training_loss_running_mean 1058.68 learning_rate 0.00020000 total_sec 5322.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:54:22,485][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1620224.mdlus[0m
+[2025-10-18 18:54:22,611][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1620224.pt[0m
+[2025-10-18 18:54:38,533][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1625088.mdlus[0m
+[2025-10-18 18:54:38,669][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1625088.pt[0m
+[2025-10-18 18:54:55,330][main][INFO] - [94msamples 1630208.0 training_loss 1080.95 training_loss_running_mean 1008.66 learning_rate 0.00020000 total_sec 5355.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:54:55,452][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1630208.mdlus[0m
+[2025-10-18 18:54:55,596][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1630208.pt[0m
+[2025-10-18 18:55:11,588][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1635072.mdlus[0m
+[2025-10-18 18:55:11,705][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1635072.pt[0m
+[2025-10-18 18:55:28,378][main][INFO] - [94msamples 1640192.0 training_loss 1066.05 training_loss_running_mean 1027.98 learning_rate 0.00020000 total_sec 5388.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:55:28,527][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1640192.mdlus[0m
+[2025-10-18 18:55:28,662][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1640192.pt[0m
+[2025-10-18 18:55:44,667][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1645056.mdlus[0m
+[2025-10-18 18:55:44,782][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1645056.pt[0m
+[2025-10-18 18:56:01,427][main][INFO] - [94msamples 1650176.0 training_loss 1108.71 training_loss_running_mean 1045.43 learning_rate 0.00020000 total_sec 5421.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:56:01,570][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1650176.mdlus[0m
+[2025-10-18 18:56:01,702][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1650176.pt[0m
+[2025-10-18 18:56:17,564][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1655040.mdlus[0m
+[2025-10-18 18:56:17,697][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1655040.pt[0m
+[2025-10-18 18:56:34,318][main][INFO] - [94msamples 1660160.0 training_loss 903.12  training_loss_running_mean 1041.57 learning_rate 0.00020000 total_sec 5454.6  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:56:34,448][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1660160.mdlus[0m
+[2025-10-18 18:56:34,586][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1660160.pt[0m
+[2025-10-18 18:56:50,508][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1665024.mdlus[0m
+[2025-10-18 18:56:50,639][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1665024.pt[0m
+[2025-10-18 18:57:07,198][main][INFO] - [94msamples 1670144.0 training_loss 1133.84 training_loss_running_mean 1032.37 learning_rate 0.00020000 total_sec 5487.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:57:07,337][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1670144.mdlus[0m
+[2025-10-18 18:57:07,467][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1670144.pt[0m
+[2025-10-18 18:57:23,425][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1675008.mdlus[0m
+[2025-10-18 18:57:23,544][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1675008.pt[0m
+[2025-10-18 18:57:40,087][main][INFO] - [94msamples 1680128.0 training_loss 1108.44 training_loss_running_mean 1039.92 learning_rate 0.00020000 total_sec 5520.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:57:40,236][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1680128.mdlus[0m
+[2025-10-18 18:57:40,365][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1680128.pt[0m
+[2025-10-18 18:57:57,099][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1685248.mdlus[0m
+[2025-10-18 18:57:57,231][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1685248.pt[0m
+[2025-10-18 18:58:13,119][main][INFO] - [94msamples 1690112.0 training_loss 976.53  training_loss_running_mean 1022.28 learning_rate 0.00020000 total_sec 5553.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:58:13,254][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1690112.mdlus[0m
+[2025-10-18 18:58:13,390][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1690112.pt[0m
+[2025-10-18 18:58:30,174][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1695232.mdlus[0m
+[2025-10-18 18:58:30,307][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1695232.pt[0m
+[2025-10-18 18:58:46,052][main][INFO] - [94msamples 1700096.0 training_loss 1071.81 training_loss_running_mean 1021.81 learning_rate 0.00020000 total_sec 5586.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:58:46,184][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1700096.mdlus[0m
+[2025-10-18 18:58:46,313][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1700096.pt[0m
+[2025-10-18 18:59:03,124][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1705216.mdlus[0m
+[2025-10-18 18:59:03,261][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1705216.pt[0m
+[2025-10-18 18:59:18,949][main][INFO] - [94msamples 1710080.0 training_loss 952.65  training_loss_running_mean 1025.74 learning_rate 0.00020000 total_sec 5619.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:59:19,075][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1710080.mdlus[0m
+[2025-10-18 18:59:19,209][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1710080.pt[0m
+[2025-10-18 18:59:35,955][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1715200.mdlus[0m
+[2025-10-18 18:59:36,096][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1715200.pt[0m
+[2025-10-18 18:59:51,937][main][INFO] - [94msamples 1720064.0 training_loss 1015.33 training_loss_running_mean 1039.38 learning_rate 0.00020000 total_sec 5652.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 18:59:52,081][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1720064.mdlus[0m
+[2025-10-18 18:59:52,213][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1720064.pt[0m
+[2025-10-18 19:00:09,002][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1725184.mdlus[0m
+[2025-10-18 19:00:09,128][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1725184.pt[0m
+[2025-10-18 19:00:24,729][main][INFO] - [94msamples 1730048.0 training_loss 1099.82 training_loss_running_mean 1041.64 learning_rate 0.00020000 total_sec 5685.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:00:24,858][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1730048.mdlus[0m
+[2025-10-18 19:00:24,995][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1730048.pt[0m
+[2025-10-18 19:00:41,364][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1735168.mdlus[0m
+[2025-10-18 19:00:41,501][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1735168.pt[0m
+[2025-10-18 19:00:57,110][main][INFO] - [94msamples 1740032.0 training_loss 949.49  training_loss_running_mean 994.75  learning_rate 0.00020000 total_sec 5717.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:00:57,241][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1740032.mdlus[0m
+[2025-10-18 19:00:57,378][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1740032.pt[0m
+[2025-10-18 19:01:14,237][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1745152.mdlus[0m
+[2025-10-18 19:01:14,360][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1745152.pt[0m
+[2025-10-18 19:01:30,152][main][INFO] - [94msamples 1750016.0 training_loss 930.99  training_loss_running_mean 1019.04 learning_rate 0.00020000 total_sec 5750.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:01:30,300][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1750016.mdlus[0m
+[2025-10-18 19:01:30,445][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1750016.pt[0m
+[2025-10-18 19:01:47,297][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1755136.mdlus[0m
+[2025-10-18 19:01:47,423][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1755136.pt[0m
+[2025-10-18 19:02:03,191][main][INFO] - [94msamples 1760000.0 training_loss 1113.03 training_loss_running_mean 1013.06 learning_rate 0.00020000 total_sec 5783.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:02:03,334][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1760000.mdlus[0m
+[2025-10-18 19:02:03,485][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1760000.pt[0m
+[2025-10-18 19:02:20,136][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1765120.mdlus[0m
+[2025-10-18 19:02:20,281][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1765120.pt[0m
+[2025-10-18 19:02:36,875][main][INFO] - [94msamples 1770240.0 training_loss 961.07  training_loss_running_mean 1011.35 learning_rate 0.00020000 total_sec 5817.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:02:37,027][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1770240.mdlus[0m
+[2025-10-18 19:02:37,155][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1770240.pt[0m
+[2025-10-18 19:02:53,103][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1775104.mdlus[0m
+[2025-10-18 19:02:53,238][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1775104.pt[0m
+[2025-10-18 19:03:09,902][main][INFO] - [94msamples 1780224.0 training_loss 1044.24 training_loss_running_mean 1021.10 learning_rate 0.00020000 total_sec 5850.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:03:10,043][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1780224.mdlus[0m
+[2025-10-18 19:03:10,172][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1780224.pt[0m
+[2025-10-18 19:03:26,116][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1785088.mdlus[0m
+[2025-10-18 19:03:26,240][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1785088.pt[0m
+[2025-10-18 19:03:42,818][main][INFO] - [94msamples 1790208.0 training_loss 893.12  training_loss_running_mean 1019.59 learning_rate 0.00020000 total_sec 5883.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:03:42,941][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1790208.mdlus[0m
+[2025-10-18 19:03:43,066][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1790208.pt[0m
+[2025-10-18 19:03:58,928][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1795072.mdlus[0m
+[2025-10-18 19:03:59,044][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1795072.pt[0m
+[2025-10-18 19:04:15,753][main][INFO] - [94msamples 1800192.0 training_loss 1068.48 training_loss_running_mean 1028.13 learning_rate 0.00020000 total_sec 5916.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:04:15,896][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1800192.mdlus[0m
+[2025-10-18 19:04:16,025][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1800192.pt[0m
+[2025-10-18 19:04:31,858][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1805056.mdlus[0m
+[2025-10-18 19:04:31,985][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1805056.pt[0m
+[2025-10-18 19:04:48,678][main][INFO] - [94msamples 1810176.0 training_loss 958.86  training_loss_running_mean 1016.48 learning_rate 0.00020000 total_sec 5948.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:04:48,811][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1810176.mdlus[0m
+[2025-10-18 19:04:48,942][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1810176.pt[0m
+[2025-10-18 19:05:04,969][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1815040.mdlus[0m
+[2025-10-18 19:05:05,100][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1815040.pt[0m
+[2025-10-18 19:05:21,638][main][INFO] - [94msamples 1820160.0 training_loss 1056.75 training_loss_running_mean 1004.55 learning_rate 0.00020000 total_sec 5981.9  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:05:21,770][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1820160.mdlus[0m
+[2025-10-18 19:05:21,910][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1820160.pt[0m
+[2025-10-18 19:05:37,801][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1825024.mdlus[0m
+[2025-10-18 19:05:37,930][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1825024.pt[0m
+[2025-10-18 19:05:54,548][main][INFO] - [94msamples 1830144.0 training_loss 1048.00 training_loss_running_mean 1018.60 learning_rate 0.00020000 total_sec 6014.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:05:54,689][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1830144.mdlus[0m
+[2025-10-18 19:05:54,814][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1830144.pt[0m
+[2025-10-18 19:06:10,778][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1835008.mdlus[0m
+[2025-10-18 19:06:10,907][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1835008.pt[0m
+[2025-10-18 19:06:27,609][main][INFO] - [94msamples 1840128.0 training_loss 952.28  training_loss_running_mean 1007.98 learning_rate 0.00020000 total_sec 6047.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:06:27,746][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1840128.mdlus[0m
+[2025-10-18 19:06:27,883][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1840128.pt[0m
+[2025-10-18 19:06:44,579][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1845248.mdlus[0m
+[2025-10-18 19:06:44,723][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1845248.pt[0m
+[2025-10-18 19:07:00,517][main][INFO] - [94msamples 1850112.0 training_loss 1107.34 training_loss_running_mean 1011.20 learning_rate 0.00020000 total_sec 6080.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:07:00,645][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1850112.mdlus[0m
+[2025-10-18 19:07:00,764][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1850112.pt[0m
+[2025-10-18 19:07:17,685][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1855232.mdlus[0m
+[2025-10-18 19:07:17,815][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1855232.pt[0m
+[2025-10-18 19:07:33,565][main][INFO] - [94msamples 1860096.0 training_loss 924.01  training_loss_running_mean 1015.07 learning_rate 0.00020000 total_sec 6113.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:07:33,702][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1860096.mdlus[0m
+[2025-10-18 19:07:33,828][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1860096.pt[0m
+[2025-10-18 19:07:50,593][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1865216.mdlus[0m
+[2025-10-18 19:07:50,714][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1865216.pt[0m
+[2025-10-18 19:08:06,604][main][INFO] - [94msamples 1870080.0 training_loss 1027.13 training_loss_running_mean 1031.27 learning_rate 0.00020000 total_sec 6146.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:08:06,742][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1870080.mdlus[0m
+[2025-10-18 19:08:06,874][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1870080.pt[0m
+[2025-10-18 19:08:23,614][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1875200.mdlus[0m
+[2025-10-18 19:08:23,740][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1875200.pt[0m
+[2025-10-18 19:08:39,598][main][INFO] - [94msamples 1880064.0 training_loss 1143.48 training_loss_running_mean 997.24  learning_rate 0.00020000 total_sec 6179.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:08:39,736][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1880064.mdlus[0m
+[2025-10-18 19:08:39,849][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1880064.pt[0m
+[2025-10-18 19:08:56,621][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1885184.mdlus[0m
+[2025-10-18 19:08:56,760][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1885184.pt[0m
+[2025-10-18 19:09:12,573][main][INFO] - [94msamples 1890048.0 training_loss 929.74  training_loss_running_mean 1019.74 learning_rate 0.00020000 total_sec 6212.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:09:12,723][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1890048.mdlus[0m
+[2025-10-18 19:09:12,859][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1890048.pt[0m
+[2025-10-18 19:09:29,616][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1895168.mdlus[0m
+[2025-10-18 19:09:29,751][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1895168.pt[0m
+[2025-10-18 19:09:45,522][main][INFO] - [94msamples 1900032.0 training_loss 985.87  training_loss_running_mean 1015.22 learning_rate 0.00020000 total_sec 6245.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:09:45,640][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1900032.mdlus[0m
+[2025-10-18 19:09:45,776][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1900032.pt[0m
+[2025-10-18 19:10:02,601][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1905152.mdlus[0m
+[2025-10-18 19:10:02,724][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1905152.pt[0m
+[2025-10-18 19:10:18,611][main][INFO] - [94msamples 1910016.0 training_loss 1041.03 training_loss_running_mean 1009.69 learning_rate 0.00020000 total_sec 6278.8  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:10:18,749][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1910016.mdlus[0m
+[2025-10-18 19:10:18,884][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1910016.pt[0m
+[2025-10-18 19:10:35,556][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1915136.mdlus[0m
+[2025-10-18 19:10:35,675][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1915136.pt[0m
+[2025-10-18 19:10:51,471][main][INFO] - [94msamples 1920000.0 training_loss 1038.66 training_loss_running_mean 1011.49 learning_rate 0.00020000 total_sec 6311.7  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:10:51,602][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1920000.mdlus[0m
+[2025-10-18 19:10:51,724][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1920000.pt[0m
+[2025-10-18 19:11:08,477][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1925120.mdlus[0m
+[2025-10-18 19:11:08,620][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1925120.pt[0m
+[2025-10-18 19:11:25,195][main][INFO] - [94msamples 1930240.0 training_loss 977.58  training_loss_running_mean 1009.79 learning_rate 0.00020000 total_sec 6345.4  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:11:25,318][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1930240.mdlus[0m
+[2025-10-18 19:11:25,438][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1930240.pt[0m
+[2025-10-18 19:11:41,360][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1935104.mdlus[0m
+[2025-10-18 19:11:41,499][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1935104.pt[0m
+[2025-10-18 19:11:58,089][main][INFO] - [94msamples 1940224.0 training_loss 910.26  training_loss_running_mean 1015.66 learning_rate 0.00020000 total_sec 6378.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:11:58,229][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1940224.mdlus[0m
+[2025-10-18 19:11:58,368][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1940224.pt[0m
+[2025-10-18 19:12:14,259][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1945088.mdlus[0m
+[2025-10-18 19:12:14,376][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1945088.pt[0m
+[2025-10-18 19:12:31,067][main][INFO] - [94msamples 1950208.0 training_loss 1066.22 training_loss_running_mean 1015.38 learning_rate 0.00020000 total_sec 6411.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:12:31,202][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1950208.mdlus[0m
+[2025-10-18 19:12:31,333][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1950208.pt[0m
+[2025-10-18 19:12:47,205][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1955072.mdlus[0m
+[2025-10-18 19:12:47,351][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1955072.pt[0m
+[2025-10-18 19:13:04,046][main][INFO] - [94msamples 1960192.0 training_loss 934.26  training_loss_running_mean 1008.76 learning_rate 0.00020000 total_sec 6444.3  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:13:04,176][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1960192.mdlus[0m
+[2025-10-18 19:13:04,315][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1960192.pt[0m
+[2025-10-18 19:13:20,285][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1965056.mdlus[0m
+[2025-10-18 19:13:20,437][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1965056.pt[0m
+[2025-10-18 19:13:36,966][main][INFO] - [94msamples 1970176.0 training_loss 1102.62 training_loss_running_mean 1007.15 learning_rate 0.00020000 total_sec 6477.2  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:13:37,094][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1970176.mdlus[0m
+[2025-10-18 19:13:37,225][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1970176.pt[0m
+[2025-10-18 19:13:53,124][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1975040.mdlus[0m
+[2025-10-18 19:13:53,244][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1975040.pt[0m
+[2025-10-18 19:14:09,861][main][INFO] - [94msamples 1980160.0 training_loss 1057.91 training_loss_running_mean 1030.43 learning_rate 0.00020000 total_sec 6510.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:14:09,986][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1980160.mdlus[0m
+[2025-10-18 19:14:10,109][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1980160.pt[0m
+[2025-10-18 19:14:25,999][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1985024.mdlus[0m
+[2025-10-18 19:14:26,125][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1985024.pt[0m
+[2025-10-18 19:14:42,815][main][INFO] - [94msamples 1990144.0 training_loss 1047.18 training_loss_running_mean 1020.72 learning_rate 0.00020000 total_sec 6543.1  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:14:42,956][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1990144.mdlus[0m
+[2025-10-18 19:14:43,071][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1990144.pt[0m
+[2025-10-18 19:14:59,017][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.1995008.mdlus[0m
+[2025-10-18 19:14:59,162][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.1995008.pt[0m
+[2025-10-18 19:15:15,716][main][INFO] - [94msamples 2000128.0 training_loss 925.86  training_loss_running_mean 1019.31 learning_rate 0.00020000 total_sec 6576.0  sec_per_tick 0.8     sec_per_sample 0.00    cpu_mem_gb 5.83   peak_gpu_mem_gb 8.80   peak_gpu_mem_reserved_gb 9.41  [0m
+[2025-10-18 19:15:15,857][checkpoint][INFO] - [92mSaved model state dictionary: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/UNet.0.2000128.mdlus[0m
+[2025-10-18 19:15:15,981][checkpoint][INFO] - [92mSaved training checkpoint: C:\Users\fyp\Desktop\FYP\corrdiff\checkpoints_regression/checkpoint.0.2000128.pt[0m
+[2025-10-18 19:15:15,988][main][INFO] - [94mTraining Completed.[0m

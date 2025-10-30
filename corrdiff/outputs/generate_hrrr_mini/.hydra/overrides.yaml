@@ -1,0 +1,5 @@
+- ++generation.io.input_data_filename=era5_input_for_corrdiff.nc
+- ++generation.io.output_filename=generated_hrrr_output.nc
+- ++generation.times=[2018-08-01T01:00:00]
+- ++generation.io.res_ckpt_filename=./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus
+- ++generation.io.reg_ckpt_filename=./checkpoints_regression_batch_64/UNet.0.1875200.mdlus

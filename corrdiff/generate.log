@@ -1,0 +1,9 @@
+[13:47:17 - generate - INFO] Using dataset: hrrr_mini
+[13:47:33 - generate - INFO] Patch-based training disabled
+[13:47:33 - generate - INFO] Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[13:47:33 - generate - INFO] Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[13:47:33 - generate - INFO] Generating images, saving results to generated_hrrr_output.nc...
+[13:47:34 - generate - INFO] starting index: 0
+[13:47:36 - generate - INFO] Total time to run 1 steps and 2 members = 2.114353271484375 s
+[13:47:36 - generate - INFO] Average time per batch element = 1.0571766357421875 s
+[13:47:36 - generate - INFO] Generation Completed.

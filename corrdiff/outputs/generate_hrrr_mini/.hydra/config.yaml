@@ -1,0 +1,78 @@
+dataset:
+  type: hrrr_mini
+  data_path: C:\Users\fyp\Desktop\FYP\corrdiff\datasets\hrrr_mini\hrrr_mini_train.nc
+  stats_path: C:\Users\fyp\Desktop\FYP\corrdiff\datasets\hrrr_mini\stats.json
+  output_variables:
+  - 10u
+  - 10v
+  max_samples: null
+sampler:
+  type: stochastic
+generation:
+  num_ensembles: 2
+  seed_batch_size: 1
+  inference_mode: all
+  hr_mean_conditioning: true
+  times_range: null
+  has_lead_time: false
+  perf:
+    use_fp16: false
+    use_torch_compile: false
+    num_writer_workers: 1
+    use_apex_gn: false
+    profile_mode: false
+    io_syncronous: true
+  patching: false
+  times:
+  - '2018-08-01T01:00:00'
+  io:
+    res_ckpt_filename: ./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus
+    reg_ckpt_filename: ./checkpoints_regression_batch_64/UNet.0.1875200.mdlus
+    output_variables:
+    - t2m
+    - u10m
+    - v10m
+    - refc
+    - gust
+    - d2m
+    - rh2m
+    - tp
+    - cape
+    - cin
+    - tcc
+    - dswrf
+    - dlwrf
+    - vbdsf
+    - veril
+    - hpbl
+    input_variables:
+    - u10m
+    - v10m
+    - t2m
+    - tcwv
+    - sp
+    - msl
+    - u1000
+    - u850
+    - u500
+    - u250
+    - v1000
+    - v850
+    - v500
+    - v250
+    - z1000
+    - z850
+    - z500
+    - z250
+    - t1000
+    - t850
+    - t500
+    - t250
+    - q1000
+    - q850
+    - q500
+    - q250
+    input_data_filename: era5_input_for_corrdiff.nc
+    output_filename: generated_hrrr_output.nc
+wandb:
+  mode: offline

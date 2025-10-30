@@ -1,0 +1,68 @@
+dataset:
+  type: cwb
+  data_path: D:\Taiwan\cwa_dataset\cwa_dataset\cwa_dataset.zarr
+  in_channels:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 9
+  - 10
+  - 11
+  - 12
+  - 17
+  - 18
+  - 19
+  out_channels:
+  - 0
+  - 1
+  - 2
+  - 3
+  img_shape_x: 448
+  img_shape_y: 448
+  add_grid: true
+  ds_factor: 4
+  min_path: null
+  max_path: null
+  global_means_path: null
+  global_stds_path: null
+model:
+  name: regression
+  hr_mean_conditioning: false
+  model_args:
+    N_grid_channels: 4
+    embedding_type: zero
+    model_channels: 64
+    channel_mult:
+    - 1
+    - 2
+    - 2
+    attn_resolutions:
+    - 16
+training:
+  hp:
+    training_duration: 200000000
+    total_batch_size: 8
+    batch_size_per_gpu: 2
+    lr: 0.0002
+    grad_clip_threshold: null
+    lr_decay: 1
+    lr_rampup: 10000000
+    lr_decay_rate: 500000.0
+  perf:
+    fp_optimizations: amp-bf16
+    dataloader_workers: 4
+    songunet_checkpoint_level: 0
+  io:
+    regression_checkpoint_path: null
+    print_progress_freq: 1000
+    save_checkpoint_freq: 5000
+    save_n_recent_checkpoints: -1
+    validation_freq: 5000
+    validation_steps: 10
+  precision: fp16
+wandb:
+  mode: offline
+  results_dir: ./wandb
+  watch_model: false

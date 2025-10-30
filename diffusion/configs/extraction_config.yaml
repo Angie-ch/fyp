@@ -1,0 +1,21 @@
+# Embedding提取配置文件
+paths:
+  two_tower_model: "C:/Users/fyp/Desktop/FYP/Two_Tower_Model/checkpoints"
+  data_cache: "C:/Users/fyp/Desktop/FYP/Two_Tower_Model/data_cache"
+  typhoon_tracks: "D:/ibtracs/processed_typhoon_tracks.csv"
+  output_embeddings: "data/real_embeddings_sequences.pkl"
+
+model:
+  checkpoint_name: "best_model.pth"  # 模型权重文件名
+  image_channels: 38                 # 输入图像通道数
+  embedding_dim: 1024                # 输出embedding维度
+
+processing:
+  batch_size: 32                     # 批处理大小
+  num_workers: 4                     # 数据加载线程数
+  device: "cuda"                     # 设备
+
+data:
+  min_sequence_length: 10            # 最小序列长度（过滤短序列）
+  max_missing_ratio: 0.2             # 最大缺失比率
+

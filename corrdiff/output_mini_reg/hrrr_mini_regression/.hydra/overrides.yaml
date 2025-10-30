@@ -1,0 +1,4 @@
+- ++dataset.data_path=./datasets/hrrr_mini/hrrr_mini_train.nc
+- ++dataset.stats_path=./datasets/hrrr_mini/stats.json
+- ++training.hp.batch_size_per_gpu=64
+- ++training.hp.total_batch_size=256

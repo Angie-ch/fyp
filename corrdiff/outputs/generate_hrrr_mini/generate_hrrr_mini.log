@@ -1,0 +1,193 @@
+[2025-10-20 23:08:49,773][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-20 23:09:05,547][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-20 23:09:05,549][generate][INFO] - [94mLoading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...[0m
+[2025-10-20 23:09:05,881][generate][INFO] - [94mLoading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...[0m
+[2025-10-20 23:09:06,080][generate][INFO] - [94mGenerating images, saving results to corrdiff_output.nc...[0m
+[2025-10-20 23:09:06,826][generate][INFO] - [94mstarting index: 0[0m
+[2025-10-20 23:09:08,938][generate][INFO] - [94mTotal time to run 1 steps and 2 members = 2.11095263671875 s[0m
+[2025-10-20 23:09:08,939][generate][INFO] - [94mAverage time per batch element = 1.055476318359375 s[0m
+[2025-10-20 23:09:08,949][generate][INFO] - [94mGeneration Completed.[0m
+[2025-10-21 10:59:17,490][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-21 10:59:32,672][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-21 10:59:32,673][generate][INFO] - [94mLoading residual network from "None"...[0m
+[2025-10-21 11:01:11,104][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-21 11:01:26,298][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-21 11:01:26,299][generate][INFO] - [94mLoading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...[0m
+[2025-10-21 11:01:26,629][generate][INFO] - [94mLoading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...[0m
+[2025-10-21 11:01:26,815][generate][INFO] - [94mGenerating images, saving results to regression_output.nc...[0m
+[2025-10-21 11:01:27,541][generate][INFO] - [94mstarting index: 0[0m
+[2025-10-21 11:01:29,669][generate][INFO] - [94mTotal time to run 1 steps and 2 members = 2.12674365234375 s[0m
+[2025-10-21 11:01:29,670][generate][INFO] - [94mAverage time per batch element = 1.063371826171875 s[0m
+[2025-10-21 11:01:29,689][generate][INFO] - [94mGeneration Completed.[0m
+[2025-10-21 11:15:09,733][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-21 11:15:24,818][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-21 11:15:24,820][generate][INFO] - [94mLoading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...[0m
+[2025-10-21 11:15:25,133][generate][INFO] - [94mLoading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...[0m
+[2025-10-21 11:15:25,307][generate][INFO] - [94mGenerating images, saving results to corrdiff_output.nc...[0m
+[2025-10-21 11:15:25,830][generate][INFO] - [94mstarting index: 0[0m
+[2025-10-21 11:15:27,861][generate][INFO] - [94mTotal time to run 1 steps and 2 members = 2.0304517822265624 s[0m
+[2025-10-21 11:15:27,862][generate][INFO] - [94mAverage time per batch element = 1.0152258911132812 s[0m
+[2025-10-21 11:15:27,872][generate][INFO] - [94mGeneration Completed.[0m
+[2025-10-21 12:02:42,933][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-21 20:01:37,904][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-21 20:01:55,322][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-21 20:01:55,323][generate][INFO] - [94mLoading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...[0m
+[2025-10-21 20:01:55,735][generate][INFO] - [94mLoading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...[0m
+[2025-10-21 20:01:55,948][generate][INFO] - [94mGenerating images, saving results to corrdiff_output.nc...[0m
+[2025-10-21 20:01:56,880][generate][INFO] - [94mstarting index: 0[0m
+[2025-10-21 20:01:59,471][generate][INFO] - [94mTotal time to run 1 steps and 2 members = 2.58987890625 s[0m
+[2025-10-21 20:01:59,471][generate][INFO] - [94mAverage time per batch element = 1.294939453125 s[0m
+[2025-10-21 20:01:59,483][generate][INFO] - [94mGeneration Completed.[0m
+[2025-10-21 20:02:42,017][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-21 20:02:58,082][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-21 20:02:58,084][generate][INFO] - [94mLoading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...[0m
+[2025-10-21 20:02:58,459][generate][INFO] - [94mLoading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...[0m
+[2025-10-21 20:02:58,687][generate][INFO] - [94mGenerating images, saving results to corrdiff_output.nc...[0m
+[2025-10-21 20:02:59,404][generate][INFO] - [94mstarting index: 0[0m
+[2025-10-21 20:03:01,955][generate][INFO] - [94mTotal time to run 1 steps and 2 members = 2.54946533203125 s[0m
+[2025-10-21 20:03:01,955][generate][INFO] - [94mAverage time per batch element = 1.274732666015625 s[0m
+[2025-10-21 20:03:01,969][generate][INFO] - [94mGeneration Completed.[0m
+[2025-10-21 20:05:53,032][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-21 20:06:08,525][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-21 20:06:08,526][generate][INFO] - [94mLoading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...[0m
+[2025-10-21 20:06:08,870][generate][INFO] - [94mLoading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...[0m
+[2025-10-21 20:06:09,083][generate][INFO] - [94mGenerating images, saving results to ./generated_hrrr_output.nc...[0m
+[2025-10-21 20:06:09,636][generate][INFO] - [94mstarting index: 0[0m
+[2025-10-21 20:06:11,770][generate][INFO] - [94mTotal time to run 1 steps and 2 members = 2.13224609375 s[0m
+[2025-10-21 20:06:11,772][generate][INFO] - [94mAverage time per batch element = 1.066123046875 s[0m
+[2025-10-21 20:06:11,791][generate][INFO] - [94mGeneration Completed.[0m
+[2025-10-22 10:56:14,789][generate][INFO] - [94mUsing dataset: hrrr_mini[0m
+[2025-10-22 10:56:31,919][generate][INFO] - [94mPatch-based training disabled[0m
+[2025-10-22 10:56:31,920][generate][INFO] - [94mLoading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...[0m
+[2025-10-22 10:56:32,366][generate][INFO] - [94mLoading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...[0m
+[2025-10-22 10:56:32,577][generate][INFO] - [94mGenerating images, saving results to ./generated_hrrr_output.nc...[0m
+[2025-10-22 10:56:33,432][generate][INFO] - [94mstarting index: 0[0m
+[2025-10-22 10:56:36,079][generate][INFO] - [94mTotal time to run 1 steps and 2 members = 2.646059814453125 s[0m
+[2025-10-22 10:56:36,079][generate][INFO] - [94mAverage time per batch element = 1.3230299072265626 s[0m
+[2025-10-22 10:56:36,090][generate][INFO] - [94mGeneration Completed.[0m
+[2025-10-22 10:59:52,765][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 11:00:08,533][generate][INFO] - Patch-based training disabled
+[2025-10-22 11:00:08,533][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 11:00:08,887][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 11:00:09,103][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 11:00:09,595][generate][INFO] - starting index: 0
+[2025-10-22 11:00:11,615][generate][INFO] - Total time to run 1 steps and 2 members = 2.0192835693359377 s
+[2025-10-22 11:00:11,615][generate][INFO] - Average time per batch element = 1.0096417846679688 s
+[2025-10-22 11:00:11,628][generate][INFO] - Generation Completed.
+[2025-10-22 11:39:33,442][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 11:39:50,718][generate][INFO] - Patch-based training disabled
+[2025-10-22 11:39:50,718][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 11:39:51,059][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 11:39:51,255][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 11:39:51,737][generate][INFO] - starting index: 0
+[2025-10-22 11:39:54,034][generate][INFO] - Total time to run 1 steps and 2 members = 2.295663330078125 s
+[2025-10-22 11:39:54,034][generate][INFO] - Average time per batch element = 1.1478316650390625 s
+[2025-10-22 11:39:54,047][generate][INFO] - Generation Completed.
+[2025-10-22 11:42:11,344][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 11:42:26,727][generate][INFO] - Patch-based training disabled
+[2025-10-22 11:42:26,727][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 11:42:27,049][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 11:42:27,250][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 11:42:27,722][generate][INFO] - starting index: 0
+[2025-10-22 11:42:29,886][generate][INFO] - Total time to run 1 steps and 2 members = 2.163314453125 s
+[2025-10-22 11:42:29,886][generate][INFO] - Average time per batch element = 1.0816572265625 s
+[2025-10-22 11:42:29,898][generate][INFO] - Generation Completed.
+[2025-10-22 11:59:40,080][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 12:00:36,133][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 12:01:05,072][generate][INFO] - Patch-based training disabled
+[2025-10-22 12:01:05,072][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 12:01:05,406][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 12:01:05,600][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 12:01:06,071][generate][INFO] - starting index: 0
+[2025-10-22 12:12:02,184][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 12:12:17,478][generate][INFO] - Patch-based training disabled
+[2025-10-22 12:12:17,478][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 12:12:17,795][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 12:12:18,001][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 12:12:18,489][generate][INFO] - starting index: 0
+[2025-10-22 12:12:20,568][generate][INFO] - Total time to run 1 steps and 2 members = 2.077953857421875 s
+[2025-10-22 12:12:20,568][generate][INFO] - Average time per batch element = 1.0389769287109376 s
+[2025-10-22 12:12:20,583][generate][INFO] - Generation Completed.
+[2025-10-22 12:13:05,956][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 12:13:21,510][generate][INFO] - Patch-based training disabled
+[2025-10-22 12:13:21,511][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 12:13:21,820][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 12:13:22,017][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 12:13:22,493][generate][INFO] - starting index: 0
+[2025-10-22 12:13:24,522][generate][INFO] - Total time to run 1 steps and 2 members = 2.0291925048828126 s
+[2025-10-22 12:13:24,522][generate][INFO] - Average time per batch element = 1.0145962524414063 s
+[2025-10-22 12:13:24,532][generate][INFO] - Generation Completed.
+[2025-10-22 12:14:22,564][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 12:14:38,086][generate][INFO] - Patch-based training disabled
+[2025-10-22 12:14:38,086][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 12:14:38,390][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 12:14:38,594][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 12:14:39,067][generate][INFO] - starting index: 0
+[2025-10-22 12:14:41,256][generate][INFO] - Total time to run 1 steps and 2 members = 2.189234619140625 s
+[2025-10-22 12:14:41,257][generate][INFO] - Average time per batch element = 1.0946173095703124 s
+[2025-10-22 12:14:41,266][generate][INFO] - Generation Completed.
+[2025-10-22 12:23:15,583][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 12:23:31,369][generate][INFO] - Patch-based training disabled
+[2025-10-22 12:23:31,370][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 12:23:31,659][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 12:23:31,846][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 12:23:32,334][generate][INFO] - starting index: 0
+[2025-10-22 12:23:34,413][generate][INFO] - Total time to run 1 steps and 2 members = 2.0786748046875 s
+[2025-10-22 12:23:34,414][generate][INFO] - Average time per batch element = 1.03933740234375 s
+[2025-10-22 12:23:34,423][generate][INFO] - Generation Completed.
+[2025-10-22 12:24:00,144][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 12:24:15,937][generate][INFO] - Patch-based training disabled
+[2025-10-22 12:24:15,937][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 12:24:16,279][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 12:24:16,472][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 12:24:16,957][generate][INFO] - starting index: 0
+[2025-10-22 12:24:19,034][generate][INFO] - Total time to run 1 steps and 2 members = 2.07663818359375 s
+[2025-10-22 12:24:19,034][generate][INFO] - Average time per batch element = 1.038319091796875 s
+[2025-10-22 12:24:19,046][generate][INFO] - Generation Completed.
+[2025-10-22 13:30:26,518][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 13:31:41,936][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 13:31:57,433][generate][INFO] - Patch-based training disabled
+[2025-10-22 13:31:57,433][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 13:31:57,777][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 13:31:57,966][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 13:31:58,617][generate][INFO] - starting index: 0
+[2025-10-22 13:32:00,788][generate][INFO] - Total time to run 1 steps and 2 members = 2.17060009765625 s
+[2025-10-22 13:32:00,789][generate][INFO] - Average time per batch element = 1.085300048828125 s
+[2025-10-22 13:32:00,802][generate][INFO] - Generation Completed.
+[2025-10-22 13:34:27,196][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 13:35:43,463][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 13:35:59,009][generate][INFO] - Patch-based training disabled
+[2025-10-22 13:35:59,009][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 13:35:59,344][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 13:35:59,537][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 13:36:00,296][generate][INFO] - starting index: 0
+[2025-10-22 13:36:02,379][generate][INFO] - Total time to run 1 steps and 2 members = 2.079897705078125 s
+[2025-10-22 13:36:02,379][generate][INFO] - Average time per batch element = 1.0399488525390626 s
+[2025-10-22 13:36:02,388][generate][INFO] - Generation Completed.
+[2025-10-22 13:39:28,644][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 13:39:44,163][generate][INFO] - Patch-based training disabled
+[2025-10-22 13:39:44,164][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 13:39:44,484][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 13:39:44,681][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 13:39:45,170][generate][INFO] - starting index: 0
+[2025-10-22 13:39:47,231][generate][INFO] - Total time to run 1 steps and 2 members = 2.0605302734375 s
+[2025-10-22 13:39:47,231][generate][INFO] - Average time per batch element = 1.03026513671875 s
+[2025-10-22 13:39:47,243][generate][INFO] - Generation Completed.
+[2025-10-22 13:46:07,442][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 13:46:22,987][generate][INFO] - Patch-based training disabled
+[2025-10-22 13:46:22,987][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 13:46:23,303][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 13:46:23,495][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 13:46:23,977][generate][INFO] - starting index: 0
+[2025-10-22 13:46:26,026][generate][INFO] - Total time to run 1 steps and 2 members = 2.04851513671875 s
+[2025-10-22 13:46:26,027][generate][INFO] - Average time per batch element = 1.024257568359375 s
+[2025-10-22 13:46:26,037][generate][INFO] - Generation Completed.
+[2025-10-22 13:47:17,468][generate][INFO] - Using dataset: hrrr_mini
+[2025-10-22 13:47:33,075][generate][INFO] - Patch-based training disabled
+[2025-10-22 13:47:33,076][generate][INFO] - Loading residual network from "./checkpoints_diffusion/EDMPrecondSuperResolution.0.8000000.mdlus"...
+[2025-10-22 13:47:33,424][generate][INFO] - Loading network from "./checkpoints_regression_batch_64/UNet.0.1875200.mdlus"...
+[2025-10-22 13:47:33,613][generate][INFO] - Generating images, saving results to generated_hrrr_output.nc...
+[2025-10-22 13:47:34,098][generate][INFO] - starting index: 0
+[2025-10-22 13:47:36,212][generate][INFO] - Total time to run 1 steps and 2 members = 2.114353271484375 s
+[2025-10-22 13:47:36,213][generate][INFO] - Average time per batch element = 1.0571766357421875 s
+[2025-10-22 13:47:36,224][generate][INFO] - Generation Completed.

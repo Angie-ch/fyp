@@ -1,0 +1,39 @@
+# LSTM模型配置文件
+model:
+  input_dim: 1024          # 双塔模型输出维度
+  hidden_dim: 512          # LSTM隐藏层维度
+  num_layers: 3            # LSTM层数
+  dropout: 0.2             # Dropout比率
+  output_dim: 3            # 输出维度 [lon, lat, wind]
+  use_attention: true      # 是否使用注意力机制
+
+data:
+  sequence_length: 6       # 输入历史步长
+  prediction_length: 6     # 预测未来步长
+  train_ratio: 0.8         # 训练集比例
+  val_ratio: 0.1           # 验证集比例
+  batch_size: 32           # 批次大小
+  num_workers: 4           # 数据加载线程数
+
+training:
+  epochs: 100              # 训练轮数
+  learning_rate: 0.001     # 学习率
+  weight_decay: 0.0001     # 权重衰减
+  grad_clip: 1.0           # 梯度裁剪
+  early_stopping_patience: 15  # 早停耐心值
+  lr_scheduler:
+    type: "ReduceLROnPlateau"
+    factor: 0.5
+    patience: 5
+    min_lr: 0.00001
+
+paths:
+  embeddings: "data/embeddings_sequences.pkl"
+  sequences: "data/lstm_sequences.pkl"
+  checkpoint_dir: "checkpoints/lstm"
+  log_dir: "logs/lstm"
+
+device: "cuda"             # cuda 或 cpu
+mixed_precision: true      # 混合精度训练
+seed: 42                   # 随机种子
+

@@ -1,0 +1,52 @@
+hydra:
+  job:
+    chdir: false
+    name: generate_hrrr_mini
+  run:
+    dir: ./outputs/${hydra:job.name}
+  searchpath:
+  - pkg://conf/base
+defaults:
+- dataset: hrrr_mini
+- generation: non_patched
+dataset:
+  data_path: C:\Users\fyp\Desktop\FYP\corrdiff\datasets\hrrr_mini\hrrr_mini_train.nc
+  stats_path: C:\Users\fyp\Desktop\FYP\corrdiff\datasets\hrrr_mini\stats.json
+generation:
+  num_ensembles: 2
+  seed_batch_size: 1
+  times:
+  - '2020-02-02T00:00:00'
+  io:
+    res_ckpt_filename: <diffusion_checkpoint.mdlus>
+    reg_ckpt_filename: <regression_checkpoint.mdlus>
+    output_variables: ['2t', '10u', '10v', 'tp']
+    input_variables:
+    - u10m
+    - v10m
+    - t2m
+    - tcwv
+    - sp
+    - msl
+    - u1000
+    - u850
+    - u500
+    - u250
+    - v1000
+    - v850
+    - v500
+    - v250
+    - z1000
+    - z850
+    - z500
+    - z250
+    - t1000
+    - t850
+    - t500
+    - t250
+    - q1000
+    - q850
+    - q500
+    - q250
+wandb:
+  mode: offline
